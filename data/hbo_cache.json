@@ -1,398 +1,8 @@
 {
-"d1a44578-ba07-507e-b81d-9da8126421cd": {
-"start": "2026-11-29T04:01:00Z",
-"end": "2026-11-29T06:40:00Z",
-"title": "Giappone | Gala",
-"short": "Grand Prix",
-"sport": "Pattinaggio di figura",
-"league": "Giappone",
-"summary": "Torna l’ISU Grand Prix di pattinaggio di figura: sei appuntamenti tra Europa, Asia e America, con il gran finale a Chongqing, in Cina, dal 10 al 13 dicembre.",
-"url": "/it/it/sport/2026-11-29/d1a44578-ba07-507e-b81d-9da8126421cd"
-},
-"3b1f4305-8faf-5202-8226-1a7f21f3f566": {
-"start": "2026-11-29T04:45:00Z",
-"end": "2026-11-29T06:15:00Z",
-"title": "Sakai | Finale donne",
-"short": "Coppa del Mondo",
-"sport": "BMX",
-"league": "Sakai",
-"summary": "La BMX si sposta in Giappone nella prefettura di Ibaraki per un finale di stagione ad alto tasso di spettacolarità ed emozioni.",
-"url": "/it/it/sport/2026-11-29/3b1f4305-8faf-5202-8226-1a7f21f3f566"
-},
-"b4136c15-4a64-529b-bd63-0618c0b93e82": {
-"start": "2026-11-29T04:50:00Z",
-"end": "2026-11-29T06:30:00Z",
-"title": "Zhangjiakou | Parallelo a squadre",
-"short": "Coppa del Mondo",
-"sport": "Snowboard",
-"league": "Zhangjiakou",
-"summary": "Occhi puntati sulla stagione della Coppa del Mondo di snowboard (halfpipe, big air, slopestyle): spettacolo garantito con acrobazie scenografiche e salti ad altezze vertiginose.",
-"url": "/it/it/sport/2026-11-29/b4136c15-4a64-529b-bd63-0618c0b93e82"
-},
-"e22007ee-e74f-527d-bcc7-57d4e7d9a125": {
-"start": "2026-11-29T06:00:00Z",
-"end": "2026-11-29T09:50:00Z",
-"title": "Shanghai | 2a giornata",
-"short": "World Tour",
-"sport": "Short Track",
-"league": "Shanghai",
-"summary": "Le stelle dello short track mondiale tornano sul ghiaccio per l’ISU World Tour: sette tappe tra Nord America, Europa e Asia da Vancouver a Tillburg.",
-"url": "/it/it/sport/2026-11-29/e22007ee-e74f-527d-bcc7-57d4e7d9a125"
-},
-"7a4a3c63-66e8-51a6-bc80-f0c94341449b": {
-"start": "2026-11-29T07:00:00Z",
-"end": "2026-11-29T08:30:00Z",
-"title": "Sakai | Finale uomini",
-"short": "Coppa del Mondo",
-"sport": "BMX",
-"league": "Sakai",
-"summary": "La BMX si sposta in Giappone nella prefettura di Ibaraki per un finale di stagione ad alto tasso di spettacolarità ed emozioni.",
-"url": "/it/it/sport/2026-11-29/7a4a3c63-66e8-51a6-bc80-f0c94341449b"
-},
-"20367293-2b07-5b89-83fd-641e494670e0": {
-"start": "2026-11-29T07:50:00Z",
-"end": "2026-11-29T08:30:00Z",
-"title": "Ruka | 10km mass start uomini",
-"short": "Coppa del Mondo",
-"sport": "Combinata nordica",
-"league": "Ruka",
-"summary": "Telecronaca Paone Casati. Da Ruka e Trondheim fino a Oslo, da fine novembre a marzo: la Coppa del Mondo di combinata nordica propone imperdibili tappe e la caccia ai detentori delle sfere di cristallo Johannes Lamparter ",
-"url": "/it/it/sport/2026-11-29/20367293-2b07-5b89-83fd-641e494670e0"
-},
-"09b546fa-0470-507b-92c2-00b26e32c4f9": {
-"start": "2026-11-29T08:45:00Z",
-"end": "2026-11-29T09:55:00Z",
-"title": "Ruka | 20km mass start uomini",
-"short": "Coppa del Mondo",
-"sport": "Sci di fondo",
-"league": "Ruka",
-"summary": "Telecronaca Gadin-Valbusa. Dall'apertura in Finlandia al gran finale in Svezia, passando per le tappe a Dobbiaco e il Tour de Ski a inizio gennaio, i migliori fondisti si sfidano per la Coppa del Mondo.",
-"url": "/it/it/sport/2026-11-29/09b546fa-0470-507b-92c2-00b26e32c4f9"
-},
-"6c366e08-dcf0-53d1-8bca-6496b0e255d9": {
-"start": "2026-11-29T09:00:00Z",
-"end": "2026-11-29T11:00:00Z",
-"title": "Hinzenbach | HS90 donne",
-"short": "Coppa del Mondo",
-"sport": "Salto con sci",
-"league": "Hinzenbach",
-"summary": "Telecronaca Ambesi. Da Lillehammer alle finali di Planica, passando per il Gross-Titlis-Schanze e i Quattro Trampolini, occhi puntati sulla 49ª stagione di Coppa del Mondo di salto.",
-"url": "/it/it/sport/2026-11-29/6c366e08-dcf0-53d1-8bca-6496b0e255d9"
-},
-"ae8306f7-6dfe-5df3-8b5d-67a8b483a667": {
-"start": "2026-11-29T09:41:00Z",
-"end": "2026-11-29T10:43:00Z",
-"title": "Winterberg | Singolo donne (1a manche)",
-"short": "Coppa del Mondo",
-"sport": "Slittino",
-"league": "Winterberg",
-"summary": "Da fine novembre a marzo, la Coppa del Mondo di slittino mette in pista i migliori atleti internazionali in decine di gare tra singolo, doppio e a squadre.",
-"url": "/it/it/sport/2026-11-29/ae8306f7-6dfe-5df3-8b5d-67a8b483a667"
-},
-"dbb251c0-6a38-586b-9787-f9de25f769ed": {
-"start": "2026-11-29T09:50:00Z",
-"end": "2026-11-29T10:55:00Z",
-"title": "Ruka | HS142 uomini",
-"short": "Coppa del Mondo",
-"sport": "Combinata nordica",
-"league": "Ruka",
-"summary": "Telecronaca Paone Casati. Da Ruka e Trondheim fino a Oslo, da fine novembre a marzo: la Coppa del Mondo di combinata nordica propone imperdibili tappe e la caccia ai detentori delle sfere di cristallo Johannes Lamparter ",
-"url": "/it/it/sport/2026-11-29/dbb251c0-6a38-586b-9787-f9de25f769ed"
-},
-"fa95de2b-6a85-5f26-9db2-758cacfe2209": {
-"start": "2026-11-29T10:45:00Z",
-"end": "2026-11-29T12:00:00Z",
-"title": "Ruka | 20km mass start donne",
-"short": "Coppa del Mondo",
-"sport": "Sci di fondo",
-"league": "Ruka",
-"summary": "Telecronaca Gadin-Valbusa. Dall'apertura in Finlandia al gran finale in Svezia, passando per le tappe a Dobbiaco e il Tour de Ski a inizio gennaio, i migliori fondisti si sfidano per la Coppa del Mondo.",
-"url": "/it/it/sport/2026-11-29/fa95de2b-6a85-5f26-9db2-758cacfe2209"
-},
-"38f75e6d-c466-58a6-9931-1bdbd471aafa": {
-"start": "2026-11-29T11:00:00Z",
-"end": "2026-11-29T11:35:00Z",
-"title": "Altenberg | Bob a 2 donne | Heat 1",
-"short": "Coppa del Mondo",
-"sport": "Bob",
-"league": "Altenberg",
-"summary": "Da Altenberg a Sigulda, in Lettonia, da novembre a febbraio: la Coppa del Mondo di bob attraversa otto piste europee tra cui Cortina d'Ampezzo prima dei mondiali a Lillehammer.",
-"url": "/it/it/sport/2026-11-29/38f75e6d-c466-58a6-9931-1bdbd471aafa"
-},
-"e25c665e-364f-5946-a55f-0a1013e2cca6": {
-"start": "2026-11-29T11:04:00Z",
-"end": "2026-11-29T11:50:00Z",
-"title": "Winterberg | Singolo donne (2a manche)",
-"short": "Coppa del Mondo",
-"sport": "Slittino",
-"league": "Winterberg",
-"summary": "Telecronaca Barberis. Da fine novembre a marzo, la Coppa del Mondo di slittino mette in pista i migliori atleti internazionali in decine di gare tra singolo, doppio e a squadre.",
-"url": "/it/it/sport/2026-11-29/e25c665e-364f-5946-a55f-0a1013e2cca6"
-},
-"47c63986-e3ed-5b48-9466-26dc4f71a13e": {
-"start": "2026-11-29T11:05:00Z",
-"end": "2026-11-29T11:45:00Z",
-"title": "Kontiolahti | Azzeramento",
-"short": "Sprint uomini",
-"sport": "Biathlon",
-"league": "Kontiolahti",
-"summary": "La Coppa del Mondo di biathlon propone dieci tappe da non perdere, una in più rispetto alle abitudini: si parte da Kontiolahti, in Finlandia, a fine novembre, e si chiude a marzo a Oslo, in Norvegia.",
-"url": "/it/it/sport/2026-11-29/47c63986-e3ed-5b48-9466-26dc4f71a13e"
-},
-"1b2bfeb2-c713-59c2-8099-810a75f56da6": {
-"start": "2026-11-29T11:40:00Z",
-"end": "2026-11-29T13:00:00Z",
-"title": "Ruka | HS142 uomini",
-"short": "Qualificazioni | Coppa del Mondo",
-"sport": "Salto con sci",
-"league": "Ruka",
-"summary": "Telecronaca Paone Casati. Da Lillehammer alle finali di Planica, passando per il Gross-Titlis-Schanze e i Quattro Trampolini, occhi puntati sulla 49ª stagione di Coppa del Mondo di salto.",
-"url": "/it/it/sport/2026-11-29/1b2bfeb2-c713-59c2-8099-810a75f56da6"
-},
-"9a7b1f75-c237-5306-a923-fca5e8240f80": {
-"start": "2026-11-29T11:50:00Z",
-"end": "2026-11-29T13:20:00Z",
-"title": "Tabor | Prova femminile",
-"short": "Coppa del Mondo",
-"sport": "Ciclo-Cross",
-"league": "Tabor",
-"summary": "Dodici gare con la novità della Repubblica Ceca in calendario, da novembre 2026 a febbraio 2027 con il gran finale a Hoogerheide.",
-"url": "/it/it/sport/2026-11-29/9a7b1f75-c237-5306-a923-fca5e8240f80"
-},
-"a4358a5e-d7a2-5230-a54e-d89f0d763ad2": {
-"start": "2026-11-29T11:50:00Z",
-"end": "2026-11-29T13:20:00Z",
-"title": "Kontiolahti | Poligono",
-"short": "Sprint uomini",
-"sport": "Biathlon",
-"league": "Kontiolahti",
-"summary": "La Coppa del Mondo di biathlon propone dieci tappe da non perdere, una in più rispetto alle abitudini: si parte da Kontiolahti, in Finlandia, a fine novembre, e si chiude a marzo a Oslo, in Norvegia.",
-"url": "/it/it/sport/2026-11-29/a4358a5e-d7a2-5230-a54e-d89f0d763ad2"
-},
-"7a1e83f5-975c-5cad-b2ff-d426810e418e": {
-"start": "2026-11-29T11:50:00Z",
-"end": "2026-11-29T13:20:00Z",
-"title": "Kontiolahti | Sprint uomini",
-"short": "Coppa del Mondo",
-"sport": "Biathlon",
-"league": "Kontiolahti",
-"summary": "Telecronaca Puppo-Ambesi. La Coppa del Mondo di biathlon propone dieci tappe da non perdere, una in più rispetto alle abitudini: si parte da Kontiolahti, in Finlandia, a fine novembre, e si chiude a marzo a Oslo, in Norv",
-"url": "/it/it/sport/2026-11-29/7a1e83f5-975c-5cad-b2ff-d426810e418e"
-},
-"0ee5adee-c292-52b8-95fa-aab543888891": {
-"start": "2026-11-29T11:50:00Z",
-"end": "2026-11-29T13:20:00Z",
-"title": "Kontiolahti | Extra Feed",
-"short": "Sprint uomini",
-"sport": "Biathlon",
-"league": "Kontiolahti",
-"summary": "La Coppa del Mondo di biathlon propone dieci tappe da non perdere, una in più rispetto alle abitudini: si parte da Kontiolahti, in Finlandia, a fine novembre, e si chiude a marzo a Oslo, in Norvegia.",
-"url": "/it/it/sport/2026-11-29/0ee5adee-c292-52b8-95fa-aab543888891"
-},
-"43cb64c8-8852-597e-a73e-dacd49db6105": {
-"start": "2026-11-29T12:30:00Z",
-"end": "2026-11-29T13:10:00Z",
-"title": "Altenberg | Bob a 2 donne | Heat 2",
-"short": "Coppa del Mondo",
-"sport": "Bob",
-"league": "Altenberg",
-"summary": "Da Altenberg a Sigulda, in Lettonia, da novembre a febbraio: la Coppa del Mondo di bob attraversa otto piste europee tra cui Cortina d'Ampezzo prima dei mondiali a Lillehammer.",
-"url": "/it/it/sport/2026-11-29/43cb64c8-8852-597e-a73e-dacd49db6105"
-},
-"a1735d3f-f0b7-5c1f-9a9f-20269ba8d47b": {
-"start": "2026-11-29T12:43:00Z",
-"end": "2026-11-29T13:42:00Z",
-"title": "Winterberg | Staffetta",
-"short": "Coppa del Mondo",
-"sport": "Slittino",
-"league": "Winterberg",
-"summary": "Da fine novembre a marzo, la Coppa del Mondo di slittino mette in pista i migliori atleti internazionali in decine di gare tra singolo, doppio e a squadre.",
-"url": "/it/it/sport/2026-11-29/a1735d3f-f0b7-5c1f-9a9f-20269ba8d47b"
-},
-"b477f0ea-9b93-566c-86a1-19181800c37b": {
-"start": "2026-11-29T13:00:00Z",
-"end": "2026-11-29T16:30:00Z",
-"title": "Snooker",
-"short": "UK Championship | Primo turno",
-"sport": "Snooker",
-"league": "UK Championship",
-"summary": "Allo York Barbican si accendono i riflettori sul primo dei tre eventi della Triple Crown: si gioca lo UK Championship. Detentore del titolo l'inglese Mark Selby.",
-"url": "/it/it/sport/2026-11-29/b477f0ea-9b93-566c-86a1-19181800c37b"
-},
-"9108ec04-d193-552b-a77c-8a3b9dfca604": {
-"start": "2026-11-29T13:00:00Z",
-"end": "2026-11-29T16:30:00Z",
-"title": "Snooker",
-"short": "UK Championship | Primo turno",
-"sport": "Snooker",
-"league": "UK Championship",
-"summary": "Action from the UK Championship at the York Barbican, the first Triple Crown tournament of the season.",
-"url": "/it/it/sport/2026-11-29/9108ec04-d193-552b-a77c-8a3b9dfca604"
-},
-"593aeaae-403d-5a1c-98a8-c00c6e1ff3f6": {
-"start": "2026-11-29T13:00:00Z",
-"end": "2026-11-29T16:30:00Z",
-"title": "Snooker",
-"short": "UK Championship | Primo turno",
-"sport": "Snooker",
-"league": "UK Championship",
-"summary": "Telecronaca Campagna. Allo York Barbican si accendono i riflettori sul primo dei tre eventi della Triple Crown: si gioca lo UK Championship. Detentore del titolo l'inglese Mark Selby.",
-"url": "/it/it/sport/2026-11-29/593aeaae-403d-5a1c-98a8-c00c6e1ff3f6"
-},
-"f4d279a3-8076-599d-be36-6d1323fbb78f": {
-"start": "2026-11-29T13:05:00Z",
-"end": "2026-11-29T15:05:00Z",
-"title": "Ruka | HS142 uomini",
-"short": "Coppa del Mondo",
-"sport": "Salto con sci",
-"league": "Ruka",
-"summary": "Telecronaca Paone Casati. Da Lillehammer alle finali di Planica, passando per il Gross-Titlis-Schanze e i Quattro Trampolini, occhi puntati sulla 49ª stagione di Coppa del Mondo di salto.",
-"url": "/it/it/sport/2026-11-29/f4d279a3-8076-599d-be36-6d1323fbb78f"
-},
-"82260db1-4eaa-5803-b512-49373f23614c": {
-"start": "2026-11-29T13:20:00Z",
-"end": "2026-11-29T14:50:00Z",
-"title": "Tabor | Prova maschile",
-"short": "Coppa del Mondo",
-"sport": "Ciclo-Cross",
-"league": "Tabor",
-"summary": "Dodici gare con la novità della Repubblica Ceca in calendario, da novembre 2026 a febbraio 2027 con il gran finale a Hoogerheide.",
-"url": "/it/it/sport/2026-11-29/82260db1-4eaa-5803-b512-49373f23614c"
-},
-"35834cd1-3117-5bb0-b4b7-4394f946b8b0": {
-"start": "2026-11-29T14:20:00Z",
-"end": "2026-11-29T15:00:00Z",
-"title": "Kontiolahti | Azzeramento",
-"short": "Sprint donne",
-"sport": "Biathlon",
-"league": "Kontiolahti",
-"summary": "La Coppa del Mondo di biathlon propone dieci tappe da non perdere, una in più rispetto alle abitudini: si parte da Kontiolahti, in Finlandia, a fine novembre, e si chiude a marzo a Oslo, in Norvegia.",
-"url": "/it/it/sport/2026-11-29/35834cd1-3117-5bb0-b4b7-4394f946b8b0"
-},
-"eeeaf8ba-d533-5076-be6a-61a6c50986ee": {
-"start": "2026-11-29T14:30:00Z",
-"end": "2026-11-29T15:15:00Z",
-"title": "Altenberg | Bob a 4 uomini | Heat 1",
-"short": "Coppa del Mondo",
-"sport": "Bob",
-"league": "Altenberg",
-"summary": "Da Altenberg a Sigulda, in Lettonia, da novembre a febbraio: la Coppa del Mondo di bob attraversa otto piste europee tra cui Cortina d'Ampezzo prima dei mondiali a Lillehammer.",
-"url": "/it/it/sport/2026-11-29/eeeaf8ba-d533-5076-be6a-61a6c50986ee"
-},
-"2702536b-6381-5be3-8e1f-99b80bba6b6b": {
-"start": "2026-11-29T18:45:00Z",
-"end": "2026-11-29T20:15:00Z",
-"title": "Killington | Slalom donne (2a manche)",
-"short": "Coppa del Mondo",
-"sport": "Sci alpino",
-"league": "Killington",
-"summary": "Telecronaca Bonzi-Alfieri. Lo sci alpino torna protagonista per la 61ª Coppa del Mondo FIS: da Sölden a Sun Valley, per un totale di 20 tappe di pura adrenalina alla conquista delle Sfere di Cristallo.",
-"url": "/it/it/sport/2026-11-29/2702536b-6381-5be3-8e1f-99b80bba6b6b"
-},
-"01cbe270-e68c-5952-91b5-1ba33088e8ee": {
-"start": "2026-11-29T19:00:00Z",
-"end": "2026-11-29T22:30:00Z",
-"title": "Judd Trump - Hossein Vafaei",
-"short": "UK Championship | Primo turno",
-"sport": "Snooker",
-"league": "UK Championship",
-"summary": "Telecronaca Cavalli. Allo York Barbican si accendono i riflettori sul primo dei tre eventi della Triple Crown: si gioca lo UK Championship. Detentore del titolo l'inglese Mark Selby.",
-"url": "/it/it/sport/2026-11-29/01cbe270-e68c-5952-91b5-1ba33088e8ee"
-},
-"f9196123-ce8d-5dbf-94c5-57862c833ae5": {
-"start": "2026-11-29T19:00:00Z",
-"end": "2026-11-29T22:30:00Z",
-"title": "Chris Wakelin - Joe O'Connor",
-"short": "UK Championship | Primo turno",
-"sport": "Snooker",
-"league": "UK Championship",
-"summary": "Allo York Barbican si accendono i riflettori sul primo dei tre eventi della Triple Crown: si gioca lo UK Championship. Detentore del titolo l'inglese Mark Selby.",
-"url": "/it/it/sport/2026-11-29/f9196123-ce8d-5dbf-94c5-57862c833ae5"
-},
-"7278f021-5360-5898-b817-0e9990f78106": {
-"start": "2026-11-29T19:00:00Z",
-"end": "2026-11-29T22:30:00Z",
-"title": "Multiview",
-"short": "UK Championship | Primo turno",
-"sport": "Snooker",
-"league": "UK Championship",
-"summary": "Allo York Barbican si accendono i riflettori sul primo dei tre eventi della Triple Crown: si gioca lo UK Championship. Detentore del titolo l'inglese Mark Selby.",
-"url": "/it/it/sport/2026-11-29/7278f021-5360-5898-b817-0e9990f78106"
-},
-"a8768a0b-117b-593e-9b81-023f8f0e59fd": {
-"start": "2026-11-29T19:45:00Z",
-"end": "2026-11-29T21:15:00Z",
-"title": "Copper Mountain | Gigante uomini (2a manche)",
-"short": "Coppa del Mondo",
-"sport": "Sci alpino",
-"league": "Copper Mountain",
-"summary": "Telecronaca Filicic-Varettoni. Lo sci alpino torna protagonista per la 61ª Coppa del Mondo FIS: da Sölden a Sun Valley, per un totale di 21 tappe di pura adrenalina alla conquista delle Sfere di Cristallo.",
-"url": "/it/it/sport/2026-11-29/a8768a0b-117b-593e-9b81-023f8f0e59fd"
-},
-"50252e9f-06bc-5a12-b3f8-981b98ab81f3": {
-"start": "2026-11-30T13:00:00Z",
-"end": "2026-11-30T16:30:00Z",
-"title": "Multivew",
-"short": "UK Championship | Primo turno",
-"sport": "Snooker",
-"league": "UK Championship",
-"summary": "Allo York Barbican si accendono i riflettori sul primo dei tre eventi della Triple Crown: si gioca lo UK Championship. Detentore del titolo l'inglese Mark Selby.",
-"url": "/it/it/sport/2026-11-30/50252e9f-06bc-5a12-b3f8-981b98ab81f3"
-},
-"53edf300-c888-5361-a053-98319cb050f5": {
-"start": "2026-11-30T13:00:00Z",
-"end": "2026-11-30T16:30:00Z",
-"title": "Snooker",
-"short": "UK Championship | Primo turno",
-"sport": "Snooker",
-"league": "UK Championship",
-"summary": "Allo York Barbican si accendono i riflettori sul primo dei tre eventi della Triple Crown: si gioca lo UK Championship. Detentore del titolo l'inglese Mark Selby.",
-"url": "/it/it/sport/2026-11-30/53edf300-c888-5361-a053-98319cb050f5"
-},
-"d982aeee-9737-574a-8c95-4970cb736bc5": {
-"start": "2026-11-30T13:00:00Z",
-"end": "2026-11-30T16:30:00Z",
-"title": "Snooker",
-"short": "UK Championship | Primo turno",
-"sport": "Snooker",
-"league": "UK Championship",
-"summary": "Telecronaca Secchi. Allo York Barbican si accendono i riflettori sul primo dei tre eventi della Triple Crown: si gioca lo UK Championship. Detentore del titolo l'inglese Mark Selby.",
-"url": "/it/it/sport/2026-11-30/d982aeee-9737-574a-8c95-4970cb736bc5"
-},
-"d1068c23-542f-5e9d-abee-9e69a172ac73": {
-"start": "2026-11-30T19:00:00Z",
-"end": "2026-11-30T22:30:00Z",
-"title": "Snooker",
-"short": "UK Championship | Primo turno",
-"sport": "Snooker",
-"league": "UK Championship",
-"summary": "Telecronaca Campagna. Allo York Barbican si accendono i riflettori sul primo dei tre eventi della Triple Crown: si gioca lo UK Championship. Detentore del titolo l'inglese Mark Selby.",
-"url": "/it/it/sport/2026-11-30/d1068c23-542f-5e9d-abee-9e69a172ac73"
-},
-"f684df44-3220-54a2-98f1-5b9979578b18": {
-"start": "2026-11-30T19:00:00Z",
-"end": "2026-11-30T22:30:00Z",
-"title": "Multivew",
-"short": "UK Championship | Primo turno",
-"sport": "Snooker",
-"league": "UK Championship",
-"summary": "Allo York Barbican si accendono i riflettori sul primo dei tre eventi della Triple Crown: si gioca lo UK Championship. Detentore del titolo l'inglese Mark Selby.",
-"url": "/it/it/sport/2026-11-30/f684df44-3220-54a2-98f1-5b9979578b18"
-},
-"3c4cb4f6-74ae-5c07-817b-2312c0b4f49b": {
-"start": "2026-11-30T19:00:00Z",
-"end": "2026-11-30T22:30:00Z",
-"title": "Snooker",
-"short": "UK Championship | Primo turno",
-"sport": "Snooker",
-"league": "UK Championship",
-"summary": "Allo York Barbican si accendono i riflettori sul primo dei tre eventi della Triple Crown: si gioca lo UK Championship. Detentore del titolo l'inglese Mark Selby.",
-"url": "/it/it/sport/2026-11-30/3c4cb4f6-74ae-5c07-817b-2312c0b4f49b"
-},
 "3ae1ef86-c83a-5bf2-bd4f-216d1529a36e": {
 "start": "2026-12-01T13:00:00Z",
 "end": "2026-12-01T16:30:00Z",
-"title": "Snooker",
+"title": "Zhao Xintong - Dylan Emery",
 "short": "UK Championship | Primo turno",
 "sport": "Snooker",
 "league": "UK Championship",
@@ -598,5 +208,135 @@
 "league": "World Challenge",
 "summary": "Telecronaca Pomponi-Bellicini. Il meglio del golf mondiale, protagonista con appuntamenti di livello assoluto, in diretta dai green più prestigiosi del globo.",
 "url": "/it/it/sport/2026-12-3/1116fec4-e143-52cd-bd26-0f04472a714d"
+},
+"538a5aa7-e95b-5f41-a408-ceae3f8fe437": {
+"start": "2026-12-03T17:45:00Z",
+"end": "2026-12-03T20:00:00Z",
+"title": "Beaver Creek | Discesa uomini",
+"short": "Coppa del Mondo",
+"sport": "Sci alpino",
+"league": "Beaver Creek",
+"summary": "Telecronaca Filicic-Varettoni. Lo sci alpino torna protagonista per la 61ª Coppa del Mondo FIS: da Sölden a Sun Valley, per un totale di 21 tappe di pura adrenalina alla conquista delle Sfere di Cristallo.",
+"url": "/it/it/sport/2026-12-3/538a5aa7-e95b-5f41-a408-ceae3f8fe437"
+},
+"6fc4c69d-1e76-5043-b43c-f922a0dd7a7f": {
+"start": "2026-12-03T19:00:00Z",
+"end": "2026-12-03T22:30:00Z",
+"title": "Snooker",
+"short": "UK Championship | Secondo turno",
+"sport": "Snooker",
+"league": "UK Championship",
+"summary": "Telecronaca Cavalli. Allo York Barbican si accendono i riflettori sul primo dei tre eventi della Triple Crown: si gioca lo UK Championship. Detentore del titolo l'inglese Mark Selby.",
+"url": "/it/it/sport/2026-12-3/6fc4c69d-1e76-5043-b43c-f922a0dd7a7f"
+},
+"03813b53-c93f-5644-8e51-efbd91d7ede3": {
+"start": "2026-12-03T19:00:00Z",
+"end": "2026-12-03T22:30:00Z",
+"title": "Snooker",
+"short": "UK Championship | Secondo turno",
+"sport": "Snooker",
+"league": "UK Championship",
+"summary": "Allo York Barbican si accendono i riflettori sul primo dei tre eventi della Triple Crown: si gioca lo UK Championship. Detentore del titolo l'inglese Mark Selby.",
+"url": "/it/it/sport/2026-12-3/03813b53-c93f-5644-8e51-efbd91d7ede3"
+},
+"9dbdde82-f7b4-51a1-a5ad-a07812be7ef1": {
+"start": "2026-12-03T19:00:00Z",
+"end": "2026-12-03T22:30:00Z",
+"title": "Snooker",
+"short": "UK Championship | Secondo turno",
+"sport": "Snooker",
+"league": "UK Championship",
+"summary": "Allo York Barbican si accendono i riflettori sul primo dei tre eventi della Triple Crown: si gioca lo UK Championship. Detentore del titolo l'inglese Mark Selby.",
+"url": "/it/it/sport/2026-12-3/9dbdde82-f7b4-51a1-a5ad-a07812be7ef1"
+},
+"55ed5c42-b11d-5b85-b52d-85cf91317d5d": {
+"start": "2026-12-04T08:00:00Z",
+"end": "2026-12-04T09:10:00Z",
+"title": "Innsbruck | Prova maschile | Heat 1",
+"short": "Coppa del Mondo",
+"sport": "Skeleton",
+"league": "Innsbruck",
+"summary": "Da Altenberg a Sigulda, in Lettonia, da novembre a febbraio: la Coppa del Mondo di skeleton attraversa otto piste europee tra cui Cortina d'Ampezzo prima dei mondiali a Lillehammer.",
+"url": "/it/it/sport/2026-12-4/55ed5c42-b11d-5b85-b52d-85cf91317d5d"
+},
+"3a438ad7-a313-5fbf-b01a-e0ceed1beea6": {
+"start": "2026-12-04T08:15:00Z",
+"end": "2026-12-04T09:45:00Z",
+"title": "Trondheim | 10km TC donne",
+"short": "Coppa del Mondo",
+"sport": "Sci di fondo",
+"league": "Trondheim",
+"summary": "Telecronaca Gadin-Valbusa. Dall'apertura in Finlandia al gran finale in Svezia, passando per le tappe a Dobbiaco e il Tour de Ski a inizio gennaio, i migliori fondisti si sfidano per la Coppa del Mondo.",
+"url": "/it/it/sport/2026-12-4/3a438ad7-a313-5fbf-b01a-e0ceed1beea6"
+},
+"81e12ef0-d84d-5aad-8792-092694efc3b5": {
+"start": "2026-12-04T09:25:00Z",
+"end": "2026-12-04T10:15:00Z",
+"title": "Hochfilzen | Azzeramento",
+"short": "Sprint donne",
+"sport": "Biathlon",
+"league": "Hochfilzen",
+"summary": "La Coppa del Mondo di biathlon propone dieci tappe da non perdere, una in più rispetto alle abitudini: tappa austriaca per la stagione che si chiude a marzo a Oslo, in Norvegia.",
+"url": "/it/it/sport/2026-12-4/81e12ef0-d84d-5aad-8792-092694efc3b5"
+},
+"d0d8321d-dcd1-5109-81cf-bf7e27cb9b55": {
+"start": "2026-12-04T09:45:00Z",
+"end": "2026-12-04T10:45:00Z",
+"title": "Innsbruck | Prova maschile | Heat 2",
+"short": "Coppa del Mondo",
+"sport": "Skeleton",
+"league": "Innsbruck",
+"summary": "Da Altenberg a Sigulda, in Lettonia, da novembre a febbraio: la Coppa del Mondo di skeleton attraversa otto piste europee tra cui Cortina d'Ampezzo prima dei mondiali a Lillehammer.",
+"url": "/it/it/sport/2026-12-4/d0d8321d-dcd1-5109-81cf-bf7e27cb9b55"
+},
+"91272e91-6671-5dde-bfc7-fef0046dbe10": {
+"start": "2026-12-04T09:45:00Z",
+"end": "2026-12-04T10:25:00Z",
+"title": "Trondheim | HS102 donne",
+"short": "Coppa del Mondo",
+"sport": "Combinata nordica",
+"league": "Trondheim",
+"summary": "Telecronaca Paone Casati. Da Ruka e Trondheim fino a Oslo, da fine novembre a marzo: la Coppa del Mondo di combinata nordica propone imperdibili tappe e la caccia ai detentori delle sfere di cristallo Johannes Lamparter ",
+"url": "/it/it/sport/2026-12-4/91272e91-6671-5dde-bfc7-fef0046dbe10"
+},
+"dab4da81-f445-5b1a-ba02-5de7f4a9298e": {
+"start": "2026-12-04T10:15:00Z",
+"end": "2026-12-04T11:40:00Z",
+"title": "Hochfilzen | Sprint donne",
+"short": "Coppa del Mondo",
+"sport": "Biathlon",
+"league": "Hochfilzen",
+"summary": "Telecronaca Puppo-Ambesi. La Coppa del Mondo di biathlon propone dieci tappe da non perdere, una in più rispetto alle abitudini: tappa austriaca per la stagione che si chiude a marzo a Oslo, in Norvegia.",
+"url": "/it/it/sport/2026-12-4/dab4da81-f445-5b1a-ba02-5de7f4a9298e"
+},
+"a87752a8-a9ff-5ba2-91dc-2bbc579aca25": {
+"start": "2026-12-04T10:15:00Z",
+"end": "2026-12-04T11:40:00Z",
+"title": "Hochfilzen | Poligono",
+"short": "Sprint donne",
+"sport": "Biathlon",
+"league": "Hochfilzen",
+"summary": "La Coppa del Mondo di biathlon propone dieci tappe da non perdere, una in più rispetto alle abitudini: tappa austriaca per la stagione che si chiude a marzo a Oslo, in Norvegia.",
+"url": "/it/it/sport/2026-12-4/a87752a8-a9ff-5ba2-91dc-2bbc579aca25"
+},
+"971e9c47-8c33-56b3-a7b3-64513b812727": {
+"start": "2026-12-04T10:15:00Z",
+"end": "2026-12-04T11:40:00Z",
+"title": "Hochfilzen | Extra Feed",
+"short": "Sprint donne",
+"sport": "Biathlon",
+"league": "Hochfilzen",
+"summary": "La Coppa del Mondo di biathlon propone dieci tappe da non perdere, una in più rispetto alle abitudini: tappa austriaca per la stagione che si chiude a marzo a Oslo, in Norvegia.",
+"url": "/it/it/sport/2026-12-4/971e9c47-8c33-56b3-a7b3-64513b812727"
+},
+"5f864c69-b20e-5f1c-ab05-6293fbc5c7d3": {
+"start": "2026-12-04T11:00:00Z",
+"end": "2026-12-04T12:30:00Z",
+"title": "Trondheim | 10km TC uomini",
+"short": "Coppa del Mondo",
+"sport": "Sci di fondo",
+"league": "Trondheim",
+"summary": "Telecronaca Gadin-Valbusa. Dall'apertura in Finlandia al gran finale in Svezia, passando per le tappe a Dobbiaco e il Tour de Ski a inizio gennaio, i migliori fondisti si sfidano per la Coppa del Mondo.",
+"url": "/it/it/sport/2026-12-4/5f864c69-b20e-5f1c-ab05-6293fbc5c7d3"
 }
 }
