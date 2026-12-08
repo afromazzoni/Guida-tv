@@ -110,8 +110,8 @@
 "url": "/it/it/sport/2026-12-10/d16e54b7-078a-5f2a-a654-fd38a89f3a42"
 },
 "9c2f335a-e88e-5560-b4cb-77cc4384bfd9": {
-"start": "2026-12-10T12:15:00Z",
-"end": "2026-12-10T13:05:00Z",
+"start": "2026-12-10T12:20:00Z",
+"end": "2026-12-10T13:00:00Z",
 "title": "Le Grand Bornand | Azzeramento",
 "short": "Sprint donne",
 "sport": "Biathlon",
@@ -290,8 +290,8 @@
 "url": "/it/it/sport/2026-12-11/a02c49b9-4ce1-51c1-a191-bda855a2d23a"
 },
 "3f9e7d65-979a-5b6d-acf1-2fc7bb8464d5": {
-"start": "2026-12-11T12:15:00Z",
-"end": "2026-12-11T13:05:00Z",
+"start": "2026-12-11T12:20:00Z",
+"end": "2026-12-11T13:00:00Z",
 "title": "Le Grand Bornand | Azzeramento",
 "short": "Sprint uomini",
 "sport": "Biathlon",
@@ -318,5 +318,15 @@
 "league": "Shoot Out",
 "summary": "Telecronaca Campagna. Lo Shoot Out è un torneo fondato nel 1990 e che è tornato a disputarsi dal 2011 dopo 21 di assenza. Si disputa alla Tower Circus di Blackpool, in Inghilterra, dal 9 al 12 dicembre: nella scorsa stag",
 "url": "/it/it/sport/2026-12-11/f065a74c-bb6d-55dd-bdc7-3abb265dcbbe"
+},
+"fd134f67-2a97-5c47-a142-cf1826d0dfbd": {
+"start": "2026-12-11T02:50:00Z",
+"end": "2026-12-11T05:00:00Z",
+"title": "Zhangjiakou | Halfpipe",
+"short": "Coppa del Mondo",
+"sport": "Snowboard",
+"league": "Zhangjiakou",
+"summary": "Occhi puntati sulla stagione della Coppa del Mondo di snowboard (halfpipe, big air, slopestyle): spettacolo garantito con acrobazie scenografiche e salti ad altezze vertiginose.",
+"url": "/it/it/sport/2026-12-12/fd134f67-2a97-5c47-a142-cf1826d0dfbd"
 }
 }
