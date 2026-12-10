@@ -1,34 +1,4 @@
 {
-"7367cfbc-5874-542a-9aee-d2e3b77870d7": {
-"start": "2026-12-09T13:00:00Z",
-"end": "2026-12-09T17:00:00Z",
-"title": "Snooker",
-"short": "Shoot Out | Primo turno",
-"sport": "Snooker",
-"league": "Shoot Out",
-"summary": "Telecronaca Campagna. Lo Shoot Out è un torneo fondato nel 1990 e che è tornato a disputarsi dal 2011 dopo 21 di assenza. Si disputa alla Tower Circus di Blackpool, in Inghilterra, dal 9 al 12 dicembre: nella scorsa stag",
-"url": "/it/it/sport/2026-12-9/7367cfbc-5874-542a-9aee-d2e3b77870d7"
-},
-"2f1f71d3-0b2f-5466-a55f-2060ff9fd07b": {
-"start": "2026-12-09T18:10:00Z",
-"end": "2026-12-09T19:50:00Z",
-"title": "UCI Cycling Gala",
-"short": "World Tour",
-"sport": "Ciclismo",
-"league": "",
-"summary": "Telecronaca Pisaneschi. Dopo sette anni di assenza torna l'UCI Cycling Gala. Al Centro Cultural de Benidorm, in Spagna, un evento per celebrare i migliori ciclisti, squadre e nazioni della stagione ciclistica su strada.",
-"url": "/it/it/sport/2026-12-9/2f1f71d3-0b2f-5466-a55f-2060ff9fd07b"
-},
-"b12a2e03-9b61-56b2-920c-52543780f176": {
-"start": "2026-12-09T19:00:00Z",
-"end": "2026-12-09T23:00:00Z",
-"title": "Snooker",
-"short": "Shoot Out | Primo turno",
-"sport": "Snooker",
-"league": "Shoot Out",
-"summary": "Telecronaca Secchi. Lo Shoot Out è un torneo fondato nel 1990 e che è tornato a disputarsi dal 2011 dopo 21 di assenza. Si disputa alla Tower Circus di Blackpool, in Inghilterra, dal 9 al 12 dicembre: nella scorsa stagio",
-"url": "/it/it/sport/2026-12-9/b12a2e03-9b61-56b2-920c-52543780f176"
-},
 "386d8b1e-b367-52b4-8b38-fd6bf96a955d": {
 "start": "2026-12-10T05:41:00Z",
 "end": "2026-12-10T06:56:00Z",
@@ -122,8 +92,8 @@
 "4363acd9-617e-557b-b28a-da7ea0218052": {
 "start": "2026-12-10T13:00:00Z",
 "end": "2026-12-10T17:00:00Z",
-"title": "Snooker",
-"short": "Shoot Out | Primo turno",
+"title": "Shoot Out ",
+"short": "Primo turno",
 "sport": "Snooker",
 "league": "Shoot Out",
 "summary": "Telecronaca Cavalli. Lo Shoot Out è un torneo fondato nel 1990 e che è tornato a disputarsi dal 2011 dopo 21 di assenza. Si disputa alla Tower Circus di Blackpool, in Inghilterra, dal 9 al 12 dicembre: nella scorsa stagi",
@@ -172,8 +142,8 @@
 "21fc0106-13c2-53eb-b345-0091b8fbb593": {
 "start": "2026-12-10T19:00:00Z",
 "end": "2026-12-10T23:00:00Z",
-"title": "Snooker",
-"short": "Shoot Out | Primo turno",
+"title": "Shoot Out ",
+"short": "Primo turno",
 "sport": "Snooker",
 "league": "Shoot Out",
 "summary": "Telecronaca Campagna. Lo Shoot Out è un torneo fondato nel 1990 e che è tornato a disputarsi dal 2011 dopo 21 di assenza. Si disputa alla Tower Circus di Blackpool, in Inghilterra, dal 9 al 12 dicembre: nella scorsa stag",
@@ -211,7 +181,7 @@
 },
 "e9ccf44b-5c90-5070-8a7b-c4dcd49ff199": {
 "start": "2026-12-11T08:30:00Z",
-"end": "2026-12-11T09:40:00Z",
+"end": "2026-12-11T09:35:00Z",
 "title": "Innsbruck | Prova maschile | Heat 1",
 "short": "Coppa del Mondo",
 "sport": "Skeleton",
@@ -301,7 +271,7 @@
 },
 "ea65ed22-cca6-5c03-be71-638ca2a13334": {
 "start": "2026-12-11T12:30:00Z",
-"end": "2026-12-11T13:40:00Z",
+"end": "2026-12-11T13:30:00Z",
 "title": "Innsbruck | Prova femminile | Heat 1",
 "short": "Coppa del Mondo",
 "sport": "Skeleton",
@@ -312,8 +282,8 @@
 "f065a74c-bb6d-55dd-bdc7-3abb265dcbbe": {
 "start": "2026-12-11T13:00:00Z",
 "end": "2026-12-11T17:00:00Z",
-"title": "Snooker",
-"short": "Shoot Out | Secondo turno",
+"title": "Shoot Out ",
+"short": "Secondo turno",
 "sport": "Snooker",
 "league": "Shoot Out",
 "summary": "Telecronaca Campagna. Lo Shoot Out è un torneo fondato nel 1990 e che è tornato a disputarsi dal 2011 dopo 21 di assenza. Si disputa alla Tower Circus di Blackpool, in Inghilterra, dal 9 al 12 dicembre: nella scorsa stag",
@@ -328,5 +298,55 @@
 "league": "Zhangjiakou",
 "summary": "Occhi puntati sulla stagione della Coppa del Mondo di snowboard (halfpipe, big air, slopestyle): spettacolo garantito con acrobazie scenografiche e salti ad altezze vertiginose.",
 "url": "/it/it/sport/2026-12-12/fd134f67-2a97-5c47-a142-cf1826d0dfbd"
+},
+"3b58c1ae-780a-5ece-8145-8119d8deab61": {
+"start": "2026-12-10T13:26:00Z",
+"end": "2026-12-10T14:22:00Z",
+"title": "Cina | Rhythm dance sul ghiaccio",
+"short": "Grand Prix",
+"sport": "Pattinaggio di figura",
+"league": "Cina",
+"summary": "Dalla Huaxi LIVE Yudong Arena di Chongqing, in Cina il gran finale dell'ISU Grand Prix di pattinaggio di figura incorona i talenti nelle varie specialità.",
+"url": "/it/it/sport/2026-12-10/3b58c1ae-780a-5ece-8145-8119d8deab61"
+},
+"25a765b7-f4b0-567e-9c34-3e1714e338cb": {
+"start": "2026-12-11T07:50:00Z",
+"end": "2026-12-11T08:35:00Z",
+"title": "Val di Fiemme | HS141 donne",
+"short": "Coppa del Mondo",
+"sport": "Combinata nordica",
+"league": "Val di Fiemme",
+"summary": "Da Ruka e Trondheim fino a Oslo, da fine novembre a marzo: la Coppa del Mondo di combinata nordica propone imperdibili tappe e la caccia ai detentori delle sfere di cristallo Johannes Lamparter e Ida Marie Hagen.",
+"url": "/it/it/sport/2026-12-11/25a765b7-f4b0-567e-9c34-3e1714e338cb"
+},
+"57d57d40-625f-5542-b084-f7e5a527dc1d": {
+"start": "2026-12-11T08:35:00Z",
+"end": "2026-12-11T09:45:00Z",
+"title": "Val di Fiemme | HS141 uomini",
+"short": "Coppa del Mondo",
+"sport": "Combinata nordica",
+"league": "Val di Fiemme",
+"summary": "Da Ruka e Trondheim fino a Oslo, da fine novembre a marzo: la Coppa del Mondo di combinata nordica propone imperdibili tappe e la caccia ai detentori delle sfere di cristallo Johannes Lamparter e Ida Marie Hagen.",
+"url": "/it/it/sport/2026-12-11/57d57d40-625f-5542-b084-f7e5a527dc1d"
+},
+"d0a5bbb8-8600-51ae-96f2-4453d7ade11c": {
+"start": "2026-12-11T13:00:00Z",
+"end": "2026-12-11T14:50:00Z",
+"title": "Le Grand Bornand | Sprint uomini",
+"short": "Coppa del Mondo",
+"sport": "Biathlon",
+"league": "Le Grand Bornand",
+"summary": "Telecronaca Puppo-Ambesi. La Coppa del Mondo di biathlon propone dieci tappe da non perdere, una in più rispetto alle abitudini: tappa francese nell'Alta Savoia per la stagione che si chiude a marzo a Oslo, in Norvegia.",
+"url": "/it/it/sport/2026-12-11/d0a5bbb8-8600-51ae-96f2-4453d7ade11c"
+},
+"709ae786-0133-5624-b464-a49fb94b706a": {
+"start": "2026-12-11T13:05:00Z",
+"end": "2026-12-11T14:30:00Z",
+"title": "Le Grand Bornand | Poligono",
+"short": "Sprint uomini",
+"sport": "Biathlon",
+"league": "Le Grand Bornand",
+"summary": "La Coppa del Mondo di biathlon propone dieci tappe da non perdere, una in più rispetto alle abitudini: tappa francese nell'Alta Savoia per la stagione che si chiude a marzo a Oslo, in Norvegia.",
+"url": "/it/it/sport/2026-12-11/709ae786-0133-5624-b464-a49fb94b706a"
 }
 }
