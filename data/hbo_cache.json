@@ -1,334 +1,4 @@
 {
-"fd47d0aa-cbda-55d7-9d84-42881cbc1f55": {
-"start": "2026-12-11T06:41:00Z",
-"end": "2026-12-11T08:06:00Z",
-"title": "Cina | Free program coppie d'artistico",
-"short": "Junior Grand Prix",
-"sport": "Pattinaggio di figura",
-"league": "Cina",
-"summary": "Dalla Huaxi LIVE Yudong Arena di Chongqing, in Cina il gran finale dell'ISU Junior Grand Prix di pattinaggio di figura incorona i giovani talenti nelle varie specialità.",
-"url": "/it/it/sport/2026-12-12/fd47d0aa-cbda-55d7-9d84-42881cbc1f55"
-},
-"a59dee44-248a-580c-a093-a2032cf09b11": {
-"start": "2026-12-11T07:50:00Z",
-"end": "2026-12-11T08:35:00Z",
-"title": "Val di Fiemme | HS106 donne",
-"short": "Coppa del Mondo",
-"sport": "Combinata nordica",
-"league": "Val di Fiemme",
-"summary": "Telecronaca Paone Casati. Da Ruka e Trondheim fino a Oslo, da fine novembre a marzo: la Coppa del Mondo di combinata nordica propone imperdibili tappe e la caccia ai detentori delle sfere di cristallo Johannes Lamparter ",
-"url": "/it/it/sport/2026-12-11/a59dee44-248a-580c-a093-a2032cf09b11"
-},
-"7caf8380-5e46-547c-938d-03775a6bc78d": {
-"start": "2026-12-11T08:06:00Z",
-"end": "2026-12-11T09:25:00Z",
-"title": "Cina | Free dance sul ghiaccio",
-"short": "Junior Grand Prix",
-"sport": "Pattinaggio di figura",
-"league": "Cina",
-"summary": "Dalla Huaxi LIVE Yudong Arena di Chongqing, in Cina il gran finale dell'ISU Junior Grand Prix di pattinaggio di figura incorona i giovani talenti nelle varie specialità.",
-"url": "/it/it/sport/2026-12-11/7caf8380-5e46-547c-938d-03775a6bc78d"
-},
-"e9ccf44b-5c90-5070-8a7b-c4dcd49ff199": {
-"start": "2026-12-11T08:30:00Z",
-"end": "2026-12-11T09:35:00Z",
-"title": "Innsbruck | Prova maschile | Heat 1",
-"short": "Coppa del Mondo",
-"sport": "Skeleton",
-"league": "Innsbruck",
-"summary": "Da Altenberg a Sigulda, in Lettonia, da novembre a febbraio: la Coppa del Mondo di skeleton attraversa otto piste europee tra cui Cortina d'Ampezzo prima dei mondiali a Lillehammer.",
-"url": "/it/it/sport/2026-12-11/e9ccf44b-5c90-5070-8a7b-c4dcd49ff199"
-},
-"dab696c0-731d-5798-a386-c6f470deff32": {
-"start": "2026-12-11T08:35:00Z",
-"end": "2026-12-11T09:45:00Z",
-"title": "Val di Fiemme | HS106 uomini",
-"short": "Coppa del Mondo",
-"sport": "Combinata nordica",
-"league": "Val di Fiemme",
-"summary": "Telecronaca Paone Casati. Da Ruka e Trondheim fino a Oslo, da fine novembre a marzo: la Coppa del Mondo di combinata nordica propone imperdibili tappe e la caccia ai detentori delle sfere di cristallo Johannes Lamparter ",
-"url": "/it/it/sport/2026-12-11/dab696c0-731d-5798-a386-c6f470deff32"
-},
-"221f252b-efca-5e29-b2e4-5edf215e0970": {
-"start": "2026-12-11T09:00:00Z",
-"end": "2026-12-11T13:00:00Z",
-"title": "Doha | 1a giornata",
-"short": "T100 Triathlon World Tour",
-"sport": "Triathlon",
-"league": "Doha",
-"summary": "Telecronaca Roversi-D'Annunzio. Nuovo appuntamento con il World Tour di Triathlon. Per gli atleti, professionisti e amatori, 2 km di nuoto, 80 km di bicicletta e 18 km di corsa per un totale di 100 km da coprire.",
-"url": "/it/it/sport/2026-12-11/221f252b-efca-5e29-b2e4-5edf215e0970"
-},
-"e4a2b98f-c0d7-5412-8ad9-051c5af2ff38": {
-"start": "2026-12-11T09:25:00Z",
-"end": "2026-12-11T10:21:00Z",
-"title": "Cina | Free program individuale donne",
-"short": "Junior Grand Prix",
-"sport": "Pattinaggio di figura",
-"league": "Cina",
-"summary": "Dalla Huaxi LIVE Yudong Arena di Chongqing, in Cina il gran finale dell'ISU Junior Grand Prix di pattinaggio di figura incorona i giovani talenti nelle varie specialità.",
-"url": "/it/it/sport/2026-12-11/e4a2b98f-c0d7-5412-8ad9-051c5af2ff38"
-},
-"abd32bda-b4ba-515c-beaa-228ab48c86c5": {
-"start": "2026-12-11T09:52:40Z",
-"end": "2026-12-11T10:47:40Z",
-"title": "Innsbruck | Prova maschile | Heat 2",
-"short": "Coppa del Mondo",
-"sport": "Skeleton",
-"league": "Innsbruck",
-"summary": "Da Altenberg a Sigulda, in Lettonia, da novembre a febbraio: la Coppa del Mondo di skeleton attraversa otto piste europee tra cui Cortina d'Ampezzo prima dei mondiali a Lillehammer.",
-"url": "/it/it/sport/2026-12-11/abd32bda-b4ba-515c-beaa-228ab48c86c5"
-},
-"60c34ca3-98e4-5f7c-a695-400e18338e8f": {
-"start": "2026-12-11T10:15:00Z",
-"end": "2026-12-11T12:00:00Z",
-"title": "Val Thorens | Ski Cross",
-"short": "Coppa del Mondo",
-"sport": "Sci Freestyle",
-"league": "Val Thorens",
-"summary": "Telecronaca Kok. Dalla Francia al Canada, da dicembre a marzo: la stagione di Coppa del Mondo di Ski Cross promette spettacolo con due tappe in Italia alle Tre Cime di Lavaredo e in Val di Fassa.",
-"url": "/it/it/sport/2026-12-11/60c34ca3-98e4-5f7c-a695-400e18338e8f"
-},
-"dccc9cfb-8eaf-537a-83c7-8967ce13eb87": {
-"start": "2026-12-11T10:25:00Z",
-"end": "2026-12-11T11:40:00Z",
-"title": "Cina | Short program coppie",
-"short": "Grand Prix",
-"sport": "Pattinaggio di figura",
-"league": "Cina",
-"summary": "Telecronaca Ambesi-Poli. Dalla Huaxi LIVE Yudong Arena di Chongqing, in Cina il gran finale dell'ISU Grand Prix di pattinaggio di figura incorona i talenti nelle varie specialità.",
-"url": "/it/it/sport/2026-12-11/dccc9cfb-8eaf-537a-83c7-8967ce13eb87"
-},
-"a02c49b9-4ce1-51c1-a191-bda855a2d23a": {
-"start": "2026-12-11T11:40:00Z",
-"end": "2026-12-11T13:00:00Z",
-"title": "Cina | Free program individuale uomini",
-"short": "Grand Prix",
-"sport": "Pattinaggio di figura",
-"league": "Cina",
-"summary": "Telecronaca Ambesi-Poli. Dalla Huaxi LIVE Yudong Arena di Chongqing, in Cina il gran finale dell'ISU Grand Prix di pattinaggio di figura incorona i talenti nelle varie specialità.",
-"url": "/it/it/sport/2026-12-11/a02c49b9-4ce1-51c1-a191-bda855a2d23a"
-},
-"3f9e7d65-979a-5b6d-acf1-2fc7bb8464d5": {
-"start": "2026-12-11T12:20:00Z",
-"end": "2026-12-11T13:00:00Z",
-"title": "Le Grand Bornand | Azzeramento",
-"short": "Sprint uomini",
-"sport": "Biathlon",
-"league": "Le Grand Bornand",
-"summary": "La Coppa del Mondo di biathlon propone dieci tappe da non perdere, una in più rispetto alle abitudini: tappa francese nell'Alta Savoia per la stagione che si chiude a marzo a Oslo, in Norvegia.",
-"url": "/it/it/sport/2026-12-11/3f9e7d65-979a-5b6d-acf1-2fc7bb8464d5"
-},
-"ea65ed22-cca6-5c03-be71-638ca2a13334": {
-"start": "2026-12-11T12:30:00Z",
-"end": "2026-12-11T13:30:00Z",
-"title": "Innsbruck | Prova femminile | Heat 1",
-"short": "Coppa del Mondo",
-"sport": "Skeleton",
-"league": "Innsbruck",
-"summary": "Da Altenberg a Sigulda, in Lettonia, da novembre a febbraio: la Coppa del Mondo di skeleton attraversa otto piste europee tra cui Cortina d'Ampezzo prima dei mondiali a Lillehammer.",
-"url": "/it/it/sport/2026-12-11/ea65ed22-cca6-5c03-be71-638ca2a13334"
-},
-"f065a74c-bb6d-55dd-bdc7-3abb265dcbbe": {
-"start": "2026-12-11T13:00:00Z",
-"end": "2026-12-11T17:00:00Z",
-"title": "Shoot Out ",
-"short": "Secondo turno",
-"sport": "Snooker",
-"league": "Shoot Out",
-"summary": "Telecronaca Campagna. Lo Shoot Out è un torneo fondato nel 1990 e che è tornato a disputarsi dal 2011 dopo 21 di assenza. Si disputa alla Tower Circus di Blackpool, in Inghilterra, dal 9 al 12 dicembre: nella scorsa stag",
-"url": "/it/it/sport/2026-12-11/f065a74c-bb6d-55dd-bdc7-3abb265dcbbe"
-},
-"fd134f67-2a97-5c47-a142-cf1826d0dfbd": {
-"start": "2026-12-11T02:50:00Z",
-"end": "2026-12-11T05:00:00Z",
-"title": "Zhangjiakou | Halfpipe",
-"short": "Coppa del Mondo",
-"sport": "Snowboard",
-"league": "Zhangjiakou",
-"summary": "Occhi puntati sulla stagione della Coppa del Mondo di snowboard (halfpipe, big air, slopestyle): spettacolo garantito con acrobazie scenografiche e salti ad altezze vertiginose.",
-"url": "/it/it/sport/2026-12-12/fd134f67-2a97-5c47-a142-cf1826d0dfbd"
-},
-"25a765b7-f4b0-567e-9c34-3e1714e338cb": {
-"start": "2026-12-11T07:50:00Z",
-"end": "2026-12-11T08:35:00Z",
-"title": "Val di Fiemme | HS141 donne",
-"short": "Coppa del Mondo",
-"sport": "Combinata nordica",
-"league": "Val di Fiemme",
-"summary": "Da Ruka e Trondheim fino a Oslo, da fine novembre a marzo: la Coppa del Mondo di combinata nordica propone imperdibili tappe e la caccia ai detentori delle sfere di cristallo Johannes Lamparter e Ida Marie Hagen.",
-"url": "/it/it/sport/2026-12-11/25a765b7-f4b0-567e-9c34-3e1714e338cb"
-},
-"57d57d40-625f-5542-b084-f7e5a527dc1d": {
-"start": "2026-12-11T08:35:00Z",
-"end": "2026-12-11T09:45:00Z",
-"title": "Val di Fiemme | HS141 uomini",
-"short": "Coppa del Mondo",
-"sport": "Combinata nordica",
-"league": "Val di Fiemme",
-"summary": "Da Ruka e Trondheim fino a Oslo, da fine novembre a marzo: la Coppa del Mondo di combinata nordica propone imperdibili tappe e la caccia ai detentori delle sfere di cristallo Johannes Lamparter e Ida Marie Hagen.",
-"url": "/it/it/sport/2026-12-11/57d57d40-625f-5542-b084-f7e5a527dc1d"
-},
-"d0a5bbb8-8600-51ae-96f2-4453d7ade11c": {
-"start": "2026-12-11T13:00:00Z",
-"end": "2026-12-11T14:50:00Z",
-"title": "Le Grand Bornand | Sprint uomini",
-"short": "Coppa del Mondo",
-"sport": "Biathlon",
-"league": "Le Grand Bornand",
-"summary": "Telecronaca Puppo-Ambesi. La terza tappa della Coppa del Mondo è l'ultimo appuntamento del 2026. Al via Tommaso Giacomel già vincitore della mass start nel 2025.",
-"url": "/it/it/sport/2026-12-11/d0a5bbb8-8600-51ae-96f2-4453d7ade11c"
-},
-"709ae786-0133-5624-b464-a49fb94b706a": {
-"start": "2026-12-11T13:05:00Z",
-"end": "2026-12-11T14:30:00Z",
-"title": "Le Grand Bornand | Poligono",
-"short": "Sprint uomini",
-"sport": "Biathlon",
-"league": "Le Grand Bornand",
-"summary": "La Coppa del Mondo di biathlon propone dieci tappe da non perdere, una in più rispetto alle abitudini: tappa francese nell'Alta Savoia per la stagione che si chiude a marzo a Oslo, in Norvegia.",
-"url": "/it/it/sport/2026-12-11/709ae786-0133-5624-b464-a49fb94b706a"
-},
-"34336544-a78f-560c-b7dc-32afc565b07a": {
-"start": "2026-12-11T13:00:00Z",
-"end": "2026-12-11T15:30:00Z",
-"title": "Cina | Free dance sul ghiaccio",
-"short": "Grand Prix",
-"sport": "Pattinaggio di figura",
-"league": "Cina",
-"summary": "Dalla Huaxi LIVE Yudong Arena di Chongqing, in Cina il gran finale dell'ISU Grand Prix di pattinaggio di figura incorona i talenti nelle varie specialità.",
-"url": "/it/it/sport/2026-12-11/34336544-a78f-560c-b7dc-32afc565b07a"
-},
-"be76a089-7088-5060-a82e-7270d65997d0": {
-"start": "2026-12-11T13:05:00Z",
-"end": "2026-12-11T14:30:00Z",
-"title": "Le Grand Bornand | Extra Feed",
-"short": "Sprint uomini",
-"sport": "Biathlon",
-"league": "Le Grand Bornand",
-"summary": "La Coppa del Mondo di biathlon propone dieci tappe da non perdere, una in più rispetto alle abitudini: tappa francese nell'Alta Savoia per la stagione che si chiude a marzo a Oslo, in Norvegia.",
-"url": "/it/it/sport/2026-12-11/be76a089-7088-5060-a82e-7270d65997d0"
-},
-"03466054-d786-53ff-8e47-89dcaba2e367": {
-"start": "2026-12-11T13:35:00Z",
-"end": "2026-12-11T14:05:00Z",
-"title": "Val di Fiemme | 5km compact donne",
-"short": "Coppa del Mondo",
-"sport": "Combinata nordica",
-"league": "Val di Fiemme",
-"summary": "Da Ruka e Trondheim fino a Oslo, da fine novembre a marzo: la Coppa del Mondo di combinata nordica propone imperdibili tappe e la caccia ai detentori delle sfere di cristallo Johannes Lamparter e Ida Marie Hagen.",
-"url": "/it/it/sport/2026-12-11/03466054-d786-53ff-8e47-89dcaba2e367"
-},
-"b5b2c7b8-a484-5064-8704-c6c543c01489": {
-"start": "2026-12-11T14:00:00Z",
-"end": "2026-12-11T21:00:00Z",
-"title": "Grant Thornton Invitational | Featured Groups",
-"short": "1a giornata",
-"sport": "Golf",
-"league": "Grant thornton invitational",
-"summary": "Il Grant Thornton Invitational, in Florida, chiude il 2026 del golf internazionale: al via coppie miste con i migliori giocatori del circuito maschile e femminile.",
-"url": "/it/it/sport/2026-12-11/b5b2c7b8-a484-5064-8704-c6c543c01489"
-},
-"22843c0f-ce7e-5e7e-aa90-aab1a4884dee": {
-"start": "2026-12-11T14:00:00Z",
-"end": "2026-12-11T14:50:00Z",
-"title": "Innsbruck | Prova femminile | Heat 2",
-"short": "Coppa del Mondo",
-"sport": "Skeleton",
-"league": "Innsbruck",
-"summary": "Da Altenberg a Sigulda, in Lettonia, da novembre a febbraio: la Coppa del Mondo di skeleton attraversa otto piste europee tra cui Cortina d'Ampezzo prima dei mondiali a Lillehammer.",
-"url": "/it/it/sport/2026-12-11/22843c0f-ce7e-5e7e-aa90-aab1a4884dee"
-},
-"7ec02d36-6f53-5feb-bbca-ba8c0d8d8a17": {
-"start": "2026-12-11T14:20:00Z",
-"end": "2026-12-11T14:55:00Z",
-"title": "Val di Fiemme | 7,5km compact uomini",
-"short": "Coppa del Mondo",
-"sport": "Combinata nordica",
-"league": "Val di Fiemme",
-"summary": "Telecronaca Paone Casati. Da Ruka e Trondheim fino a Oslo, da fine novembre a marzo: la Coppa del Mondo di combinata nordica propone imperdibili tappe e la caccia ai detentori delle sfere di cristallo Johannes Lamparter ",
-"url": "/it/it/sport/2026-12-11/7ec02d36-6f53-5feb-bbca-ba8c0d8d8a17"
-},
-"eab8a744-c455-5d62-915e-f26caec9d491": {
-"start": "2026-12-11T14:55:00Z",
-"end": "2026-12-11T16:55:00Z",
-"title": "Titisee Neustadt | HS142 Team uomini",
-"short": "Coppa del Mondo",
-"sport": "Salto con sci",
-"league": "Titisee Neustadt",
-"summary": "Telecronaca Paone Casati-Ambesi. Da Lillehammer alle finali di Planica, passando per il Gross-Titlis-Schanze e i Quattro Trampolini, occhi puntati sulla 49ª stagione di Coppa del Mondo di salto.",
-"url": "/it/it/sport/2026-12-11/eab8a744-c455-5d62-915e-f26caec9d491"
-},
-"41e40d47-2e9d-516b-8892-1a48122f2f81": {
-"start": "2026-12-11T14:55:00Z",
-"end": "2026-12-11T16:00:00Z",
-"title": "Davos | Sprint TL a squadre | Qualificazioni",
-"short": "Coppa del Mondo",
-"sport": "Sci di fondo",
-"league": "Davos",
-"summary": "Dall'apertura in Finlandia al gran finale in Svezia, passando per le tappe a Dobbiaco e il Tour de Ski a inizio gennaio, i migliori fondisti si sfidano per la Coppa del Mondo.",
-"url": "/it/it/sport/2026-12-13/41e40d47-2e9d-516b-8892-1a48122f2f81"
-},
-"24ba0916-8770-5fa0-bb96-6623d868c825": {
-"start": "2026-12-11T15:55:00Z",
-"end": "2026-12-11T18:35:00Z",
-"title": "Stavanger | 1a giornata",
-"short": "Coppa del Mondo",
-"sport": "Pattinaggio di velocità",
-"league": "Stavanger",
-"summary": "La Coppa del Mondo 2026/2027 di pattinaggio velocità si apre con la tappa a Stavanger (Norvegia), quarto appuntamento della nuova stagione.",
-"url": "/it/it/sport/2026-12-11/24ba0916-8770-5fa0-bb96-6623d868c825"
-},
-"2c52fc70-386d-57d7-9af8-79188f6a1a84": {
-"start": "2026-12-11T16:30:00Z",
-"end": "2026-12-11T17:30:00Z",
-"title": "Innsbruck | Gara a squadre miste",
-"short": "Coppa del Mondo",
-"sport": "Skeleton",
-"league": "Innsbruck",
-"summary": "Da Altenberg a Sigulda, in Lettonia, da novembre a febbraio: la Coppa del Mondo di skeleton attraversa otto piste europee tra cui Cortina d'Ampezzo prima dei mondiali a Lillehammer.",
-"url": "/it/it/sport/2026-12-11/2c52fc70-386d-57d7-9af8-79188f6a1a84"
-},
-"642cad6e-b190-5e4a-9c63-120a55e18862": {
-"start": "2026-12-11T16:50:00Z",
-"end": "2026-12-11T18:00:00Z",
-"title": "Davos | Sprint TL a squadre",
-"short": "Coppa del Mondo",
-"sport": "Sci di fondo",
-"league": "Davos",
-"summary": "Telecronaca Gadin-Valbusa. Dall'apertura in Finlandia al gran finale in Svezia, passando per le tappe a Dobbiaco e il Tour de Ski a inizio gennaio, i migliori fondisti si sfidano per la Coppa del Mondo.",
-"url": "/it/it/sport/2026-12-13/642cad6e-b190-5e4a-9c63-120a55e18862"
-},
-"9603a151-cadd-53a7-912f-774655b66c6f": {
-"start": "2026-12-11T17:45:00Z",
-"end": "2026-12-11T20:00:00Z",
-"title": "Beaver Creek | Discesa donne",
-"short": "Coppa del Mondo",
-"sport": "Sci alpino",
-"league": "Beaver Creek",
-"summary": "Telecronaca Bonzi-Marsaglia. Inizia la Coppa del Mondo di velocità anche per le donne e Sofia Goggia punta al massimo dopo il debutto in gigante.",
-"url": "/it/it/sport/2026-12-11/9603a151-cadd-53a7-912f-774655b66c6f"
-},
-"3a55c0fb-d0bb-5b62-8792-878ff8664c9c": {
-"start": "2026-12-11T18:00:00Z",
-"end": "2026-12-11T21:00:00Z",
-"title": "Grant Thornton Invitational | 1a giornata",
-"short": "Commento italiano | PGA Tour",
-"sport": "Golf",
-"league": "Grant thornton invitational",
-"summary": "Telecronaca Pomponi-Bellicini-Calogero. Il Grant Thornton Invitational, in Florida, chiude il 2026 del golf internazionale: al via coppie miste con i migliori giocatori del circuito maschile e femminile.",
-"url": "/it/it/sport/2026-12-11/3a55c0fb-d0bb-5b62-8792-878ff8664c9c"
-},
-"6d4e791d-3cb6-5651-adc6-2aa5eeadd49c": {
-"start": "2026-12-11T19:00:00Z",
-"end": "2026-12-11T23:00:00Z",
-"title": "Shoot Out ",
-"short": "Secondo turno",
-"sport": "Snooker",
-"league": "Shoot Out",
-"summary": "Telecronaca Secchi-Cavalli. Lo Shoot Out è un torneo fondato nel 1990 e che è tornato a disputarsi dal 2011 dopo 21 di assenza. Si disputa alla Tower Circus di Blackpool, in Inghilterra, dal 9 al 12 dicembre: nella scors",
-"url": "/it/it/sport/2026-12-11/6d4e791d-3cb6-5651-adc6-2aa5eeadd49c"
-},
 "8090e74e-72a1-57ae-8c84-f29255b1b5ce": {
 "start": "2026-12-12T02:50:00Z",
 "end": "2026-12-12T05:00:00Z",
@@ -338,5 +8,315 @@
 "league": "Zhangjiakou",
 "summary": "Occhi puntati sulla nuova stagione della Coppa del Mondo di sci freestyle: spettacolo garantito con acrobazie scenografiche e salti ad altezze vertiginose.",
 "url": "/it/it/sport/2026-12-12/8090e74e-72a1-57ae-8c84-f29255b1b5ce"
+},
+"def17983-b286-57b7-8edb-cca66327164f": {
+"start": "2026-12-12T05:23:00Z",
+"end": "2026-12-12T05:48:00Z",
+"title": "PyeongChang | Doppio donne (1a manche)",
+"short": "Coppa del Mondo",
+"sport": "Slittino",
+"league": "PyeongChang",
+"summary": "Da fine novembre a marzo, la Coppa del Mondo di slittino mette in pista i migliori atleti internazionali in decine di gare tra singolo, doppio e a squadre.",
+"url": "/it/it/sport/2026-12-13/def17983-b286-57b7-8edb-cca66327164f"
+},
+"1a8314c9-5609-596b-84ff-ad31239dbfac": {
+"start": "2026-12-12T05:48:00Z",
+"end": "2026-12-12T06:20:00Z",
+"title": "PyeongChang | Doppio uomini (1a manche)",
+"short": "Coppa del Mondo",
+"sport": "Slittino",
+"league": "PyeongChang",
+"summary": "Da fine novembre a marzo, la Coppa del Mondo di slittino mette in pista i migliori atleti internazionali in decine di gare tra singolo, doppio e a squadre.",
+"url": "/it/it/sport/2026-12-12/1a8314c9-5609-596b-84ff-ad31239dbfac"
+},
+"c3871a83-9683-5d11-92d1-69d916b5ca94": {
+"start": "2026-12-12T06:45:00Z",
+"end": "2026-12-12T07:10:00Z",
+"title": "PyeongChang | Doppio donne (2a manche)",
+"short": "Coppa del Mondo",
+"sport": "Slittino",
+"league": "PyeongChang",
+"summary": "Da fine novembre a marzo, la Coppa del Mondo di slittino mette in pista i migliori atleti internazionali in decine di gare tra singolo, doppio e a squadre.",
+"url": "/it/it/sport/2026-12-13/c3871a83-9683-5d11-92d1-69d916b5ca94"
+},
+"9ec063fe-a807-5f64-8f68-ac646e1ffe61": {
+"start": "2026-12-12T07:10:00Z",
+"end": "2026-12-12T07:42:00Z",
+"title": "PyeongChang | Doppio uomini (2a manche)",
+"short": "Coppa del Mondo",
+"sport": "Slittino",
+"league": "PyeongChang",
+"summary": "Telecronaca Barberis. Da fine novembre a marzo, la Coppa del Mondo di slittino mette in pista i migliori atleti internazionali in decine di gare tra singolo, doppio e a squadre.",
+"url": "/it/it/sport/2026-12-12/9ec063fe-a807-5f64-8f68-ac646e1ffe61"
+},
+"9ed4a6d4-ad9a-5dca-a992-f340f98565af": {
+"start": "2026-12-12T07:20:00Z",
+"end": "2026-12-12T08:05:00Z",
+"title": "Val di Fiemme | HS141 donne",
+"short": "Coppa del Mondo",
+"sport": "Combinata nordica",
+"league": "Val di Fiemme",
+"summary": "Da Ruka e Trondheim fino a Oslo, da fine novembre a marzo: la Coppa del Mondo di combinata nordica propone imperdibili tappe e la caccia ai detentori delle sfere di cristallo Johannes Lamparter e Ida Marie Hagen.",
+"url": "/it/it/sport/2026-12-12/9ed4a6d4-ad9a-5dca-a992-f340f98565af"
+},
+"1ce6758c-d31d-58e9-822e-a3388ecf1d9a": {
+"start": "2026-12-12T07:55:00Z",
+"end": "2026-12-12T09:31:00Z",
+"title": "Cina | Free program individuale uomini",
+"short": "Junior Grand Prix",
+"sport": "Pattinaggio di figura",
+"league": "Cina",
+"summary": "Dalla Huaxi LIVE Yudong Arena di Chongqing, in Cina il gran finale dell'ISU Junior Grand Prix di pattinaggio di figura incorona i giovani talenti nelle varie specialità.",
+"url": "/it/it/sport/2026-12-12/1ce6758c-d31d-58e9-822e-a3388ecf1d9a"
+},
+"98add9ea-5ca9-56b5-9c90-fa6e08974940": {
+"start": "2026-12-12T08:00:00Z",
+"end": "2026-12-12T17:30:00Z",
+"title": "Multiview",
+"short": "Sport invernali",
+"sport": "Sport invernali",
+"league": "",
+"summary": "Non perderti tutte le emozioni degli sport invernali di oggi, tra cui lo slalom gigante maschile a Val d'Isère oltre al biathlon, al salto con gli sci, allo slittino, al bob e allo snowboard cross.",
+"url": "/it/it/sport/2026-12-12/98add9ea-5ca9-56b5-9c90-fa6e08974940"
+},
+"ea4d166c-dccd-5f8c-b9a0-d764c2eb0edf": {
+"start": "2026-12-12T08:04:00Z",
+"end": "2026-12-12T09:05:00Z",
+"title": "PyeongChang | Singolo donne (1a manche)",
+"short": "Coppa del Mondo",
+"sport": "Slittino",
+"league": "PyeongChang",
+"summary": "Da fine novembre a marzo, la Coppa del Mondo di slittino mette in pista i migliori atleti internazionali in decine di gare tra singolo, doppio e a squadre.",
+"url": "/it/it/sport/2026-12-12/ea4d166c-dccd-5f8c-b9a0-d764c2eb0edf"
+},
+"a55c598c-46a1-5db7-b46a-6ead3a87f2b2": {
+"start": "2026-12-12T08:05:00Z",
+"end": "2026-12-12T09:05:00Z",
+"title": "Val di Fiemme | HS141 uomini",
+"short": "Coppa del Mondo",
+"sport": "Combinata nordica",
+"league": "Val di Fiemme",
+"summary": "Da Ruka e Trondheim fino a Oslo, da fine novembre a marzo: la Coppa del Mondo di combinata nordica propone imperdibili tappe e la caccia ai detentori delle sfere di cristallo Johannes Lamparter e Ida Marie Hagen.",
+"url": "/it/it/sport/2026-12-12/a55c598c-46a1-5db7-b46a-6ead3a87f2b2"
+},
+"a1c3ab7b-c2b7-5543-a2a5-9a588ee3a71b": {
+"start": "2026-12-12T08:45:00Z",
+"end": "2026-12-12T10:30:00Z",
+"title": "Val d'Isere | Gigante uomini (1a manche)",
+"short": "Coppa del Mondo",
+"sport": "Sci alpino",
+"league": "Val d'Isere",
+"summary": "Telecronaca Filicic-Varettoni. Il quarto gigante della stagione segna il ritorno in Europa sulla pista Face de Bellevarde. A due anni dall'infortunio torna Marcel Hirscher.",
+"url": "/it/it/sport/2026-12-12/a1c3ab7b-c2b7-5543-a2a5-9a588ee3a71b"
+},
+"1a2c1253-a102-58ef-97b5-b799763ac469": {
+"start": "2026-12-12T08:55:00Z",
+"end": "2026-12-12T10:00:00Z",
+"title": "Titisee Neustadt | HS142 uomini",
+"short": "Qualificazioni | Coppa del Mondo",
+"sport": "Salto con sci",
+"league": "Titisee Neustadt",
+"summary": "Telecronaca Paone Casati-Ambesi. Da Lillehammer alle finali di Planica, passando per il Gross-Titlis-Schanze e i Quattro Trampolini, occhi puntati sulla 49ª stagione di Coppa del Mondo di salto.",
+"url": "/it/it/sport/2026-12-12/1a2c1253-a102-58ef-97b5-b799763ac469"
+},
+"1703fb2c-fd2e-50a8-b906-8b65fb4011fe": {
+"start": "2026-12-12T09:22:40Z",
+"end": "2026-12-12T10:11:40Z",
+"title": "PyeongChang | Singolo donne (2a manche)",
+"short": "Coppa del Mondo",
+"sport": "Slittino",
+"league": "PyeongChang",
+"summary": "Telecronaca Barberis. Da fine novembre a marzo, la Coppa del Mondo di slittino mette in pista i migliori atleti internazionali in decine di gare tra singolo, doppio e a squadre.",
+"url": "/it/it/sport/2026-12-12/1703fb2c-fd2e-50a8-b906-8b65fb4011fe"
+},
+"b8b57393-73e3-5b1c-87c3-c3bef2fdd9d2": {
+"start": "2026-12-12T09:31:00Z",
+"end": "2026-12-12T11:21:00Z",
+"title": "Cina | Free program coppie",
+"short": "Grand Prix",
+"sport": "Pattinaggio di figura",
+"league": "Cina",
+"summary": "Dalla Huaxi LIVE Yudong Arena di Chongqing, in Cina il gran finale dell'ISU Grand Prix di pattinaggio di figura incorona i talenti nelle varie specialità.",
+"url": "/it/it/sport/2026-12-13/b8b57393-73e3-5b1c-87c3-c3bef2fdd9d2"
+},
+"0e75d194-0b5c-565c-b35a-e3c74aa66053": {
+"start": "2026-12-12T09:35:00Z",
+"end": "2026-12-12T11:05:00Z",
+"title": "Cervinia | SBX",
+"short": "Coppa del Mondo",
+"sport": "Snowboard",
+"league": "Cervinia",
+"summary": "Telecronaca Kok. Occhi puntati sulla stagione della Coppa del Mondo di snowboard (halfpipe, big air, slopestyle): spettacolo garantito con acrobazie scenografiche e salti ad altezze vertiginose.",
+"url": "/it/it/sport/2026-12-12/0e75d194-0b5c-565c-b35a-e3c74aa66053"
+},
+"3c3c1f49-6aea-5d7a-acde-30d25d4d655b": {
+"start": "2026-12-12T10:00:00Z",
+"end": "2026-12-12T14:00:00Z",
+"title": "Doha | 2a giornata",
+"short": "T100 Triathlon World Tour",
+"sport": "Triathlon",
+"league": "Doha",
+"summary": "Telecronaca Roversi-D'Annunzio. Nuovo appuntamento con il World Tour di Triathlon. Per gli atleti, professionisti e amatori, 2 km di nuoto, 80 km di bicicletta e 18 km di corsa per un totale di 100 km da coprire.",
+"url": "/it/it/sport/2026-12-12/3c3c1f49-6aea-5d7a-acde-30d25d4d655b"
+},
+"280b5214-cfcd-5469-9900-e4acde99dbfc": {
+"start": "2026-12-12T10:00:00Z",
+"end": "2026-12-12T10:40:00Z",
+"title": "Innsbruck | Bob singolo donne | Heat 1",
+"short": "Coppa del Mondo",
+"sport": "Bob",
+"league": "Innsbruck",
+"summary": "Da Altenberg a Sigulda, in Lettonia, da novembre a febbraio: la Coppa del Mondo di bob attraversa otto piste europee tra cui Cortina d'Ampezzo prima dei mondiali a Lillehammer.",
+"url": "/it/it/sport/2026-12-12/280b5214-cfcd-5469-9900-e4acde99dbfc"
+},
+"a1d9fdb6-d7b7-518a-8cb8-6c977da373ee": {
+"start": "2026-12-12T10:05:00Z",
+"end": "2026-12-12T11:10:00Z",
+"title": "Ruka | Moguls | Prova femminile",
+"short": "Coppa del Mondo",
+"sport": "Sci Freestyle",
+"league": "Ruka",
+"summary": "Occhi puntati sulla nuova stagione della Coppa del Mondo di sci freestyle: spettacolo garantito con acrobazie scenografiche e salti ad altezze vertiginose.",
+"url": "/it/it/sport/2026-12-12/a1d9fdb6-d7b7-518a-8cb8-6c977da373ee"
+},
+"f2b0f79a-d267-547d-891c-f784994cd40c": {
+"start": "2026-12-12T10:30:00Z",
+"end": "2026-12-12T11:00:00Z",
+"title": "Le Grand Bornand | Azzeramento",
+"short": "Inseguimento donne",
+"sport": "Biathlon",
+"league": "Le Grand Bornand",
+"summary": "La Coppa del Mondo di biathlon propone dieci tappe da non perdere, una in più rispetto alle abitudini: tappa francese nell'Alta Savoia per la stagione che si chiude a marzo a Oslo, in Norvegia.",
+"url": "/it/it/sport/2026-12-12/f2b0f79a-d267-547d-891c-f784994cd40c"
+},
+"448a44d2-0700-5323-8766-770485a9610d": {
+"start": "2026-12-12T11:00:00Z",
+"end": "2026-12-12T12:10:00Z",
+"title": "Le Grand Bornand | Inseguimento donne",
+"short": "Coppa del Mondo",
+"sport": "Biathlon",
+"league": "Le Grand Bornand",
+"summary": "Telecronaca Puppo. Ultimo appuntamento prima della sosta natalizia. Le atlete, tra cui cinque azzurre, partono con i distacchi accumulati nella sprint.",
+"url": "/it/it/sport/2026-12-12/448a44d2-0700-5323-8766-770485a9610d"
+},
+"84ba89a6-a56e-5243-b204-61b3194f2e30": {
+"start": "2026-12-12T11:05:00Z",
+"end": "2026-12-12T12:00:00Z",
+"title": "Le Grand Bornand | Extra Feed",
+"short": "Inseguimento donne",
+"sport": "Biathlon",
+"league": "Le Grand Bornand",
+"summary": "La Coppa del Mondo di biathlon propone dieci tappe da non perdere, una in più rispetto alle abitudini: tappa francese nell'Alta Savoia per la stagione che si chiude a marzo a Oslo, in Norvegia.",
+"url": "/it/it/sport/2026-12-12/84ba89a6-a56e-5243-b204-61b3194f2e30"
+},
+"80208889-5856-5e96-a5ef-e98d5c028bfe": {
+"start": "2026-12-12T11:05:00Z",
+"end": "2026-12-12T12:00:00Z",
+"title": "Le Grand Bornand | Poligono",
+"short": "Inseguimento donne",
+"sport": "Biathlon",
+"league": "Le Grand Bornand",
+"summary": "La Coppa del Mondo di biathlon propone dieci tappe da non perdere, una in più rispetto alle abitudini: tappa francese nell'Alta Savoia per la stagione che si chiude a marzo a Oslo, in Norvegia.",
+"url": "/it/it/sport/2026-12-12/80208889-5856-5e96-a5ef-e98d5c028bfe"
+},
+"e997355c-70ce-5bf7-9817-32f4ca997f55": {
+"start": "2026-12-12T11:21:00Z",
+"end": "2026-12-12T12:55:00Z",
+"title": "Cina | Free program individuale donne",
+"short": "Grand Prix",
+"sport": "Pattinaggio di figura",
+"league": "Cina",
+"summary": "Telecronaca Ambesi-Poli. Dalla Huaxi LIVE Yudong Arena di Chongqing, in Cina il gran finale dell'ISU Grand Prix di pattinaggio di figura incorona i talenti nelle varie specialità.",
+"url": "/it/it/sport/2026-12-12/e997355c-70ce-5bf7-9817-32f4ca997f55"
+},
+"5ca98ccf-8b2e-5d36-96f0-0d1d3cf2f3dd": {
+"start": "2026-12-12T11:30:00Z",
+"end": "2026-12-12T12:20:00Z",
+"title": "Innsbruck | Bob singolo donne | Heat 2",
+"short": "Coppa del Mondo",
+"sport": "Bob",
+"league": "Innsbruck",
+"summary": "Da Altenberg a Sigulda, in Lettonia, da novembre a febbraio: la Coppa del Mondo di bob attraversa otto piste europee tra cui Cortina d'Ampezzo prima dei mondiali a Lillehammer.",
+"url": "/it/it/sport/2026-12-12/5ca98ccf-8b2e-5d36-96f0-0d1d3cf2f3dd"
+},
+"8d8c5a95-fbb8-5267-9c05-2575256c879c": {
+"start": "2026-12-12T11:45:00Z",
+"end": "2026-12-12T13:30:00Z",
+"title": "Titisee Neustadt | HS142 donne",
+"short": "Coppa del Mondo",
+"sport": "Salto con sci",
+"league": "Titisee Neustadt",
+"summary": "Telecronaca Paone Casati. Da Lillehammer alle finali di Planica, passando per il Gross-Titlis-Schanze e i Quattro Trampolini, occhi puntati sulla 49ª stagione di Coppa del Mondo di salto.",
+"url": "/it/it/sport/2026-12-12/8d8c5a95-fbb8-5267-9c05-2575256c879c"
+},
+"1a1eeea0-b92a-5b3b-9f53-4025c769c64d": {
+"start": "2026-12-12T11:45:00Z",
+"end": "2026-12-12T13:00:00Z",
+"title": "Val d'Isere | Gigante uomini (2a manche)",
+"short": "Coppa del Mondo",
+"sport": "Sci alpino",
+"league": "Val d'Isere",
+"summary": "Telecronaca Filicic-Varettoni. Sette gli italiani convocati per il terzo slalom stagionale, il primo in Europa dopo la tournée americana.",
+"url": "/it/it/sport/2026-12-12/1a1eeea0-b92a-5b3b-9f53-4025c769c64d"
+},
+"61a05a9e-cee7-537c-a4ae-307d2008d59e": {
+"start": "2026-12-12T11:50:00Z",
+"end": "2026-12-12T12:20:00Z",
+"title": "Val di Fiemme | 5km Gundersen donne",
+"short": "Coppa del Mondo",
+"sport": "Combinata nordica",
+"league": "Val di Fiemme",
+"summary": "Da Ruka e Trondheim fino a Oslo, da fine novembre a marzo: la Coppa del Mondo di combinata nordica propone imperdibili tappe e la caccia ai detentori delle sfere di cristallo Johannes Lamparter e Ida Marie Hagen.",
+"url": "/it/it/sport/2026-12-12/61a05a9e-cee7-537c-a4ae-307d2008d59e"
+},
+"c87d89b3-77a1-556f-8058-8f642bc4683d": {
+"start": "2026-12-12T12:05:00Z",
+"end": "2026-12-12T14:00:00Z",
+"title": "Val Thorens | Ski Cross",
+"short": "Coppa del Mondo",
+"sport": "Sci Freestyle",
+"league": "Val Thorens",
+"summary": "Telecronaca Kok. Dalla Francia al Canada, da dicembre a marzo: la stagione di Coppa del Mondo di Ski Cross promette spettacolo con due tappe in Italia alle Tre Cime di Lavaredo e in Val di Fassa.",
+"url": "/it/it/sport/2026-12-12/c87d89b3-77a1-556f-8058-8f642bc4683d"
+},
+"9b14af3c-1cad-5850-9950-ca7f29a6eebe": {
+"start": "2026-12-12T12:35:00Z",
+"end": "2026-12-12T13:15:00Z",
+"title": "Val di Fiemme | 10km Gundersen uomini",
+"short": "Coppa del Mondo",
+"sport": "Combinata nordica",
+"league": "Val di Fiemme",
+"summary": "Da Ruka e Trondheim fino a Oslo, da fine novembre a marzo: la Coppa del Mondo di combinata nordica propone imperdibili tappe e la caccia ai detentori delle sfere di cristallo Johannes Lamparter e Ida Marie Hagen.",
+"url": "/it/it/sport/2026-12-12/9b14af3c-1cad-5850-9950-ca7f29a6eebe"
+},
+"7a52f663-2297-50d9-9727-69511861482d": {
+"start": "2026-12-12T12:55:00Z",
+"end": "2026-12-12T15:00:00Z",
+"title": "Cina | Gala",
+"short": "Grand Prix",
+"sport": "Pattinaggio di figura",
+"league": "Cina",
+"summary": "Dalla Huaxi LIVE Yudong Arena di Chongqing, in Cina il gran finale dell'ISU Grand Prix di pattinaggio di figura incorona i talenti nelle varie specialità.",
+"url": "/it/it/sport/2026-12-13/7a52f663-2297-50d9-9727-69511861482d"
+},
+"069827ad-54fd-5068-b3ff-c78e2957480e": {
+"start": "2026-12-12T13:00:00Z",
+"end": "2026-12-12T17:00:00Z",
+"title": "Shoot Out ",
+"short": "Terzo turno",
+"sport": "Snooker",
+"league": "Shoot Out",
+"summary": "Telecronaca Cavalli. Lo Shoot Out è un torneo fondato nel 1990 e che è tornato a disputarsi dal 2011 dopo 21 di assenza. Si disputa alla Tower Circus di Blackpool, in Inghilterra, dal 9 al 12 dicembre: nella scorsa stagi",
+"url": "/it/it/sport/2026-12-12/069827ad-54fd-5068-b3ff-c78e2957480e"
+},
+"4a67d094-e59d-550b-b634-c61dbc17b721": {
+"start": "2026-12-12T13:00:00Z",
+"end": "2026-12-12T13:30:00Z",
+"title": "Le Grand Bornand | Azzeramento",
+"short": "Inseguimento uomini",
+"sport": "Biathlon",
+"league": "Le Grand Bornand",
+"summary": "La Coppa del Mondo di biathlon propone dieci tappe da non perdere, una in più rispetto alle abitudini: tappa francese nell'Alta Savoia per la stagione che si chiude a marzo a Oslo, in Norvegia.",
+"url": "/it/it/sport/2026-12-12/4a67d094-e59d-550b-b634-c61dbc17b721"
 }
 }
