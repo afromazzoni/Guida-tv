@@ -142,7 +142,7 @@
 "8ec1ab4b-e877-524b-b023-3c4b8bb28a6e": {
 "start": "2026-12-16T21:00:00Z",
 "end": "2026-12-16T23:00:00Z",
-"title": "Snooker",
+"title": "Neil Robertson - Ryan Day",
 "short": "Scottish Open | Secondo turno",
 "sport": "Snooker",
 "league": "Scottish Open",
@@ -152,7 +152,7 @@
 "34539f1f-230e-59f7-98f2-3e0def9b81bc": {
 "start": "2026-12-16T21:00:00Z",
 "end": "2026-12-16T23:00:00Z",
-"title": "Snooker",
+"title": "Zhao Xintong - Liam Davies",
 "short": "Scottish Open | Secondo turno",
 "sport": "Snooker",
 "league": "Scottish Open",
@@ -162,11 +162,11 @@
 "7a453d9b-0578-543b-8f05-24ad1799aa5a": {
 "start": "2026-12-17T00:00:00Z",
 "end": "2026-12-17T04:00:00Z",
-"title": "Golf",
-"short": "Youth League",
+"title": "The Golf Channel Games",
+"short": "Team McIlroy vs Team Scheffler",
 "sport": "Golf",
 "league": "",
-"summary": "Enjoy the latest sporting action.",
+"summary": "Non perderti la sfida tra le squadre di Rory McIlroy e Scottie Scheffler in sei diverse prove di abilità durante i Golf Channel Games. Da Jupiter, in Florida.",
 "url": "/it/it/sport/2026-12-17/7a453d9b-0578-543b-8f05-24ad1799aa5a"
 },
 "0c281626-a29c-540a-a325-8bbd92912b49": {
@@ -196,7 +196,7 @@
 "short": "Scottish Open | Terzo turno",
 "sport": "Snooker",
 "league": "Scottish Open",
-"summary": "Enjoy the latest sporting action.",
+"summary": "L'edizione 2026 dello Scottish Open va in scena dal 14 al 20 dicembre al Meadowbank Sports Centre di Edimburgo, in Scozia. Nel 2025 ha trionfato l'inglese Chris Wakelin.",
 "url": "/it/it/sport/2026-12-17/ebb702d3-15e0-5226-b39b-3962c4f230c1"
 },
 "ca7e2943-7fdb-5679-9850-83740186a29f": {
@@ -226,7 +226,7 @@
 "short": "Scottish Open | Terzo turno",
 "sport": "Snooker",
 "league": "Scottish Open",
-"summary": "Enjoy the latest sporting action.",
+"summary": "L'edizione 2026 dello Scottish Open va in scena dal 14 al 20 dicembre al Meadowbank Sports Centre di Edimburgo, in Scozia. Nel 2025 ha trionfato l'inglese Chris Wakelin.",
 "url": "/it/it/sport/2026-12-17/c6bf2a41-693e-58dd-8b0f-465febe2b120"
 },
 "0198f09f-6b8e-502f-9b11-e8841e6d38ec": {
@@ -236,7 +236,7 @@
 "short": "Scottish Open | Terzo turno",
 "sport": "Snooker",
 "league": "Scottish Open",
-"summary": "Enjoy the latest sporting action.",
+"summary": "L'edizione 2026 dello Scottish Open va in scena dal 14 al 20 dicembre al Meadowbank Sports Centre di Edimburgo, in Scozia. Nel 2025 ha trionfato l'inglese Chris Wakelin.",
 "url": "/it/it/sport/2026-12-17/0198f09f-6b8e-502f-9b11-e8841e6d38ec"
 },
 "3ffab292-f261-5093-91e7-fb71d95ca536": {
@@ -246,7 +246,7 @@
 "short": "Scottish Open | Terzo turno",
 "sport": "Snooker",
 "league": "Scottish Open",
-"summary": "Enjoy the latest sporting action.",
+"summary": "L'edizione 2026 dello Scottish Open va in scena dal 14 al 20 dicembre al Meadowbank Sports Centre di Edimburgo, in Scozia. Nel 2025 ha trionfato l'inglese Chris Wakelin.",
 "url": "/it/it/sport/2026-12-17/3ffab292-f261-5093-91e7-fb71d95ca536"
 },
 "6b3507ec-9fc3-549a-a474-9d8be6e5e7b3": {
@@ -296,7 +296,7 @@
 "short": "Scottish Open | Terzo turno",
 "sport": "Snooker",
 "league": "Scottish Open",
-"summary": "Enjoy the latest sporting action.",
+"summary": "L'edizione 2026 dello Scottish Open va in scena dal 14 al 20 dicembre al Meadowbank Sports Centre di Edimburgo, in Scozia. Nel 2025 ha trionfato l'inglese Chris Wakelin.",
 "url": "/it/it/sport/2026-12-17/e07d9947-0078-508c-ace6-a66f68bad0fb"
 },
 "178ae7e8-9500-58ca-82ef-12c14bb1f5a3": {
@@ -306,7 +306,7 @@
 "short": "Scottish Open | Terzo turno",
 "sport": "Snooker",
 "league": "Scottish Open",
-"summary": "Enjoy the latest sporting action.",
+"summary": "L'edizione 2026 dello Scottish Open va in scena dal 14 al 20 dicembre al Meadowbank Sports Centre di Edimburgo, in Scozia. Nel 2025 ha trionfato l'inglese Chris Wakelin.",
 "url": "/it/it/sport/2026-12-17/178ae7e8-9500-58ca-82ef-12c14bb1f5a3"
 },
 "d6079e79-dc05-5d1f-8bac-668303f7de44": {
@@ -318,5 +318,145 @@
 "league": "Scottish Open",
 "summary": "L'edizione 2026 dello Scottish Open va in scena dal 14 al 20 dicembre al Meadowbank Sports Centre di Edimburgo, in Scozia. Nel 2025 ha trionfato l'inglese Chris Wakelin.",
 "url": "/it/it/sport/2026-12-17/d6079e79-dc05-5d1f-8bac-668303f7de44"
+},
+"358fb804-0f1b-59a2-94c7-5f822b0ea798": {
+"start": "2026-12-17T19:00:00Z",
+"end": "2026-12-17T21:00:00Z",
+"title": "Snooker",
+"short": "Scottish Open | Terzo turno",
+"sport": "Snooker",
+"league": "Scottish Open",
+"summary": "Telecronaca Campagna. L'edizione 2026 dello Scottish Open va in scena dal 14 al 20 dicembre al Meadowbank Sports Centre di Edimburgo, in Scozia. Nel 2025 ha trionfato l'inglese Chris Wakelin.",
+"url": "/it/it/sport/2026-12-17/358fb804-0f1b-59a2-94c7-5f822b0ea798"
+},
+"5d4852ab-c445-5244-8260-98c3c9feeb54": {
+"start": "2026-12-17T21:00:00Z",
+"end": "2026-12-17T23:00:00Z",
+"title": "Snooker",
+"short": "Scottish Open | Terzo turno",
+"sport": "Snooker",
+"league": "Scottish Open",
+"summary": "L'edizione 2026 dello Scottish Open va in scena dal 14 al 20 dicembre al Meadowbank Sports Centre di Edimburgo, in Scozia. Nel 2025 ha trionfato l'inglese Chris Wakelin.",
+"url": "/it/it/sport/2026-12-17/5d4852ab-c445-5244-8260-98c3c9feeb54"
+},
+"9399210f-6ee7-53a1-aa8d-f03ffe46061a": {
+"start": "2026-12-17T21:00:00Z",
+"end": "2026-12-17T23:00:00Z",
+"title": "Snooker",
+"short": "Scottish Open | Terzo turno",
+"sport": "Snooker",
+"league": "Scottish Open",
+"summary": "L'edizione 2026 dello Scottish Open va in scena dal 14 al 20 dicembre al Meadowbank Sports Centre di Edimburgo, in Scozia. Nel 2025 ha trionfato l'inglese Chris Wakelin.",
+"url": "/it/it/sport/2026-12-17/9399210f-6ee7-53a1-aa8d-f03ffe46061a"
+},
+"541413d8-97b8-504a-92c5-66fa73cb48e6": {
+"start": "2026-12-17T21:00:00Z",
+"end": "2026-12-17T23:00:00Z",
+"title": "Snooker",
+"short": "Scottish Open | Terzo turno",
+"sport": "Snooker",
+"league": "Scottish Open",
+"summary": "L'edizione 2026 dello Scottish Open va in scena dal 14 al 20 dicembre al Meadowbank Sports Centre di Edimburgo, in Scozia. Nel 2025 ha trionfato l'inglese Chris Wakelin.",
+"url": "/it/it/sport/2026-12-17/541413d8-97b8-504a-92c5-66fa73cb48e6"
+},
+"c13c0f2a-06b0-522c-9b8b-37920c033b2b": {
+"start": "2026-12-17T21:00:00Z",
+"end": "2026-12-17T23:00:00Z",
+"title": "Snooker",
+"short": "Scottish Open | Terzo turno",
+"sport": "Snooker",
+"league": "Scottish Open",
+"summary": "Telecronaca Campagna. L'edizione 2026 dello Scottish Open va in scena dal 14 al 20 dicembre al Meadowbank Sports Centre di Edimburgo, in Scozia. Nel 2025 ha trionfato l'inglese Chris Wakelin.",
+"url": "/it/it/sport/2026-12-17/c13c0f2a-06b0-522c-9b8b-37920c033b2b"
+},
+"c0f80301-6674-51ae-8b12-45cb375460a6": {
+"start": "2026-12-18T09:15:00Z",
+"end": "2026-12-18T11:00:00Z",
+"title": "Sankt Moritz | SuperG donne",
+"short": "Coppa del Mondo",
+"sport": "Sci alpino",
+"league": "Sankt Moritz",
+"summary": "Telecronaca Bonzi-Merighetti. Lo sci alpino torna protagonista per la 61ª Coppa del Mondo FIS: da Sölden a Sun Valley, per un totale di 20 tappe di pura adrenalina alla conquista delle Sfere di Cristallo.",
+"url": "/it/it/sport/2026-12-18/c0f80301-6674-51ae-8b12-45cb375460a6"
+},
+"7b59e396-ece8-59ea-ad7a-1d5da23d5690": {
+"start": "2026-12-18T09:20:00Z",
+"end": "2026-12-18T11:00:00Z",
+"title": "San Candido | Ski Cross",
+"short": "Coppa del Mondo",
+"sport": "Sci Freestyle",
+"league": "San Candido",
+"summary": "Telecronaca Roversi. Dalla Francia al Canada, da dicembre a marzo: la stagione di Coppa del Mondo di Ski Cross promette spettacolo con due tappe in Italia alle Tre Cime di Lavaredo e in Val di Fassa.",
+"url": "/it/it/sport/2026-12-19/7b59e396-ece8-59ea-ad7a-1d5da23d5690"
+},
+"2fe39dd7-c809-592e-b188-a20ff128da9d": {
+"start": "2026-12-18T10:45:00Z",
+"end": "2026-12-18T13:00:00Z",
+"title": "Val Gardena | SuperG uomini",
+"short": "Coppa del Mondo",
+"sport": "Sci alpino",
+"league": "Val Gardena",
+"summary": "Telecronaca Filicic-Varettoni. Lo sci alpino torna protagonista per la 61ª Coppa del Mondo FIS: da Sölden a Sun Valley, per un totale di 21 tappe di pura adrenalina alla conquista delle Sfere di Cristallo.",
+"url": "/it/it/sport/2026-12-18/2fe39dd7-c809-592e-b188-a20ff128da9d"
+},
+"b682d963-5300-5944-ba89-3a841124abad": {
+"start": "2026-12-18T11:50:00Z",
+"end": "2026-12-18T12:20:00Z",
+"title": "Ramsau | 5km mass start donne",
+"short": "Coppa del Mondo",
+"sport": "Combinata nordica",
+"league": "Ramsau",
+"summary": "Telecronaca Paone Casati-Ambesi. Da Ruka e Trondheim fino a Oslo, da fine novembre a marzo: la Coppa del Mondo di combinata nordica propone imperdibili tappe e la caccia ai detentori delle sfere di cristallo Johannes Lam",
+"url": "/it/it/sport/2026-12-18/b682d963-5300-5944-ba89-3a841124abad"
+},
+"15929626-eba6-5208-b338-ac7090af042b": {
+"start": "2026-12-18T12:30:00Z",
+"end": "2026-12-18T13:10:00Z",
+"title": "Cortina d'Ampezzo | Bob singolo donne | Heat 2",
+"short": "Coppa del Mondo",
+"sport": "Bob",
+"league": "Cortina d'Ampezzo",
+"summary": "Da Altenberg a Sigulda, in Lettonia, da novembre a febbraio: la Coppa del Mondo di bob attraversa otto piste europee tra cui Cortina d'Ampezzo prima dei mondiali a Lillehammer.",
+"url": "/it/it/sport/2026-12-18/15929626-eba6-5208-b338-ac7090af042b"
+},
+"c7c682ea-9ed9-5852-808c-4238543f3b88": {
+"start": "2026-12-18T12:35:00Z",
+"end": "2026-12-18T13:15:00Z",
+"title": "Ramsau | 10km mass start uomini",
+"short": "Coppa del Mondo",
+"sport": "Combinata nordica",
+"league": "Ramsau",
+"summary": "Telecronaca Paone Casati-Ambesi. Da Ruka e Trondheim fino a Oslo, da fine novembre a marzo: la Coppa del Mondo di combinata nordica propone imperdibili tappe e la caccia ai detentori delle sfere di cristallo Johannes Lam",
+"url": "/it/it/sport/2026-12-18/c7c682ea-9ed9-5852-808c-4238543f3b88"
+},
+"5416a8ce-a5f2-52b5-b898-c2005c6b69fc": {
+"start": "2026-12-18T13:00:00Z",
+"end": "2026-12-18T16:00:00Z",
+"title": "Snooker",
+"short": "Scottish Open | Quarti di finale",
+"sport": "Snooker",
+"league": "Scottish Open",
+"summary": "L'edizione 2026 dello Scottish Open va in scena dal 14 al 20 dicembre al Meadowbank Sports Centre di Edimburgo, in Scozia. Nel 2025 ha trionfato l'inglese Chris Wakelin.",
+"url": "/it/it/sport/2026-12-18/5416a8ce-a5f2-52b5-b898-c2005c6b69fc"
+},
+"9ca0c4a0-a97d-50a4-b2c5-63329b38aa16": {
+"start": "2026-12-18T13:00:00Z",
+"end": "2026-12-18T16:00:00Z",
+"title": "Snooker",
+"short": "Scottish Open | Quarti di finale",
+"sport": "Snooker",
+"league": "Scottish Open",
+"summary": "Telecronaca Campagna. L'edizione 2026 dello Scottish Open va in scena dal 14 al 20 dicembre al Meadowbank Sports Centre di Edimburgo, in Scozia. Nel 2025 ha trionfato l'inglese Chris Wakelin.",
+"url": "/it/it/sport/2026-12-18/9ca0c4a0-a97d-50a4-b2c5-63329b38aa16"
+},
+"08d87bef-0ebf-5e51-a19f-f412c7a9ddb1": {
+"start": "2026-12-18T14:00:00Z",
+"end": "2026-12-18T14:50:00Z",
+"title": "Cortina d'Ampezzo | Bob singolo donne | Heat 2",
+"short": "Coppa del Mondo",
+"sport": "Bob",
+"league": "Cortina d'Ampezzo",
+"summary": "Da Altenberg a Sigulda, in Lettonia, da novembre a febbraio: la Coppa del Mondo di bob attraversa otto piste europee tra cui Cortina d'Ampezzo prima dei mondiali a Lillehammer.",
+"url": "/it/it/sport/2026-12-18/08d87bef-0ebf-5e51-a19f-f412c7a9ddb1"
 }
 }
