@@ -1,24 +1,4 @@
 {
-"15fe708e-a16e-538d-b0ac-a13fc1cc0370": {
-"start": "2026-12-21T16:30:00Z",
-"end": "2026-12-21T18:15:00Z",
-"title": "Alta Badia | Slalom uomini (1a manche)",
-"short": "Coppa del Mondo",
-"sport": "Sci alpino",
-"league": "Alta Badia",
-"summary": "Telecronaca Filicic-Varettoni. Lo sci alpino torna protagonista per la 61ª Coppa del Mondo FIS: da Sölden a Sun Valley, per un totale di 21 tappe di pura adrenalina alla conquista delle Sfere di Cristallo.",
-"url": "/it/it/sport/2026-12-21/15fe708e-a16e-538d-b0ac-a13fc1cc0370"
-},
-"d449428d-e86a-5c89-bca4-5dc5d90e384c": {
-"start": "2026-12-21T19:30:00Z",
-"end": "2026-12-21T21:15:00Z",
-"title": "Alta Badia | Slalom uomini (2a manche)",
-"short": "Coppa del Mondo",
-"sport": "Sci alpino",
-"league": "Alta Badia",
-"summary": "Telecronaca Filicic-Varettoni. Dopo il trionfo nel gigante, Lucas Pinheiro Braathen va a caccia della doppietta sulla mitica Gran Risa. Alex Vinatzer proverà a distinguersi sulla neve di casa.",
-"url": "/it/it/sport/2026-12-21/d449428d-e86a-5c89-bca4-5dc5d90e384c"
-},
 "4dafaa49-1ce5-541c-9dfc-fa40c7f3f7a6": {
 "start": "2026-12-22T12:42:00Z",
 "end": "2026-12-22T13:57:00Z",
@@ -82,7 +62,7 @@
 "99285636-d75a-502f-9eed-1783600789d4": {
 "start": "2026-12-23T16:30:00Z",
 "end": "2026-12-23T18:15:00Z",
-"title": "Madonna Di Campiglio | Slalom uomini (1a manche)",
+"title": "Madonna di Campiglio | Slalom uomini (1a manche)",
 "short": "Coppa del Mondo",
 "sport": "Sci alpino",
 "league": "Madonna Di Campiglio",
@@ -92,7 +72,7 @@
 "bd14c458-6e29-518c-9168-2c79807a8c1f": {
 "start": "2026-12-23T19:30:00Z",
 "end": "2026-12-23T21:15:00Z",
-"title": "Madonna Di Campiglio | Slalom uomini (2a manche)",
+"title": "Madonna di Campiglio | Slalom uomini (2a manche)",
 "short": "Coppa del Mondo",
 "sport": "Sci alpino",
 "league": "Madonna Di Campiglio",
@@ -201,7 +181,7 @@
 },
 "222c1878-3aaa-5bf9-9810-45f63cc381c7": {
 "start": "2026-12-28T14:00:00Z",
-"end": "2026-12-28T15:45:00Z",
+"end": "2026-12-28T16:00:00Z",
 "title": "Oberstdorf | HS137 donne",
 "short": "Quattro Trampolini",
 "sport": "Salto con sci",
@@ -310,8 +290,8 @@
 "url": "/it/it/sport/2026-12-31/0d380d42-1cd7-585f-b541-b0e44c7d83cf"
 },
 "94b069a2-4135-54d0-90de-4d81173ab5e9": {
-"start": "2026-12-31T12:50:00Z",
-"end": "2026-12-31T14:30:00Z",
+"start": "2026-12-31T12:45:00Z",
+"end": "2026-12-31T14:45:00Z",
 "title": "Garmisch Partenkirchen | HS142 donne",
 "short": "Quattro Trampolini",
 "sport": "Salto con sci",
@@ -328,5 +308,45 @@
 "league": "Garmisch Partenkirchen",
 "summary": "Il Torneo dei Quattro Trampolini è la più prestigiosa competizione di salto con gli sci. Istituito nel 1952, si articola in quattro gare: Oberstdorf, Garmish, Innsbruck e Bischofshofen.",
 "url": "/it/it/sport/2026-12-31/0616b2f1-c1bf-5738-beb2-87dc37aed7e6"
+},
+"faf922f2-3b7c-544d-857f-d0710c965359": {
+"start": "2027-01-01T10:40:00Z",
+"end": "2027-01-01T11:45:00Z",
+"title": "Les Rousses | Sprint TC | Qualificazioni",
+"short": "Tour de Ski",
+"sport": "Sci di fondo",
+"league": "Les Rousses",
+"summary": "Nove giorni di gare in occasione della 21esima edizione del Tour de Ski: si inizia il 1° e si chiude il 5 gennaio 2027 tra Francia, Germania e finale in Italia.",
+"url": "/it/it/sport/2027-1-1/faf922f2-3b7c-544d-857f-d0710c965359"
+},
+"1aed88a3-fd56-5fe7-896b-154e6b151eed": {
+"start": "2027-01-01T12:42:00Z",
+"end": "2027-01-01T13:57:00Z",
+"title": "Baal | Prova femminile",
+"short": "X2O Badkamers Trofee",
+"sport": "Ciclo-Cross",
+"league": "DVV Trofee",
+"summary": "Lo spettacolo del Ciclo-Cross torna con l'appuntamento valido per l'X2O Badkamers Trofee. Otto tappe per un solo vincitore finale.",
+"url": "/it/it/sport/2027-1-1/1aed88a3-fd56-5fe7-896b-154e6b151eed"
+},
+"dc4317d8-0216-592b-a4ec-7dc0eb03c34a": {
+"start": "2027-01-01T13:05:00Z",
+"end": "2027-01-01T15:00:00Z",
+"title": "Les Rousses | Sprint TC",
+"short": "Tour de Ski",
+"sport": "Sci di fondo",
+"league": "Les Rousses",
+"summary": "Nove giorni di gare in occasione della 21esima edizione del Tour de Ski: si inizia il 1° e si chiude il 5 gennaio 2027 tra Francia, Germania e finale in Italia.",
+"url": "/it/it/sport/2027-1-1/dc4317d8-0216-592b-a4ec-7dc0eb03c34a"
+},
+"831fba60-0414-5b1b-b79c-53c9b12e0460": {
+"start": "2027-01-01T13:57:00Z",
+"end": "2027-01-01T15:20:00Z",
+"title": "Baal | Prova maschile",
+"short": "X2O Badkamers Trofee",
+"sport": "Ciclo-Cross",
+"league": "DVV Trofee",
+"summary": "Lo spettacolo del Ciclo-Cross torna con l'appuntamento valido per l'X2O Badkamers Trofee. Otto tappe per un solo vincitore finale.",
+"url": "/it/it/sport/2027-1-1/831fba60-0414-5b1b-b79c-53c9b12e0460"
 }
 }
