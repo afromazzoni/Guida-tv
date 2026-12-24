@@ -1,44 +1,4 @@
 {
-"9dbb8783-e646-5e2b-86b1-c3b14596cded": {
-"start": "2026-12-23T12:42:00Z",
-"end": "2026-12-23T13:57:00Z",
-"title": "Loenhout | Prova femminile",
-"short": "X2O Badkamers Trofee",
-"sport": "Ciclo-Cross",
-"league": "Loenhout",
-"summary": "Telecronaca Panchetti-Lazzaro. Lo spettacolo del Ciclo-Cross torna con l'appuntamento valido per l'X2O Badkamers Trofee. Otto tappe per un solo vincitore finale.",
-"url": "/it/it/sport/2026-12-23/9dbb8783-e646-5e2b-86b1-c3b14596cded"
-},
-"7d101e19-b540-5936-9547-f9f591fd90e2": {
-"start": "2026-12-23T13:57:00Z",
-"end": "2026-12-23T15:20:00Z",
-"title": "Loenhout | Prova maschile",
-"short": "X2O Badkamers Trofee",
-"sport": "Ciclo-Cross",
-"league": "Loenhout",
-"summary": "Telecronaca Panchetti-Lazzaro. Lo spettacolo del Ciclo-Cross torna con l'appuntamento valido per l'X2O Badkamers Trofee. Otto tappe per un solo vincitore finale.",
-"url": "/it/it/sport/2026-12-23/7d101e19-b540-5936-9547-f9f591fd90e2"
-},
-"99285636-d75a-502f-9eed-1783600789d4": {
-"start": "2026-12-23T16:30:00Z",
-"end": "2026-12-23T18:15:00Z",
-"title": "Madonna di Campiglio | Slalom uomini (1a manche)",
-"short": "Coppa del Mondo",
-"sport": "Sci alpino",
-"league": "Madonna Di Campiglio",
-"summary": "Telecronaca Filicic-Varettoni. Lo sci alpino torna protagonista per la 61ª Coppa del Mondo FIS: da Sölden a Sun Valley, per un totale di 21 tappe di pura adrenalina alla conquista delle Sfere di Cristallo.",
-"url": "/it/it/sport/2026-12-23/99285636-d75a-502f-9eed-1783600789d4"
-},
-"bd14c458-6e29-518c-9168-2c79807a8c1f": {
-"start": "2026-12-23T19:30:00Z",
-"end": "2026-12-23T21:15:00Z",
-"title": "Madonna di Campiglio | Slalom uomini (2a manche)",
-"short": "Coppa del Mondo",
-"sport": "Sci alpino",
-"league": "Madonna Di Campiglio",
-"summary": "Telecronaca Filicic-Varettoni. Lo sci alpino torna protagonista per la 61ª Coppa del Mondo FIS: da Sölden a Sun Valley, per un totale di 21 tappe di pura adrenalina alla conquista delle Sfere di Cristallo.",
-"url": "/it/it/sport/2026-12-23/bd14c458-6e29-518c-9168-2c79807a8c1f"
-},
 "b77f9714-8f0b-54a0-bd47-30dd2b90af52": {
 "start": "2026-12-25T12:37:00Z",
 "end": "2026-12-25T13:40:00Z",
@@ -80,7 +40,7 @@
 "url": "/it/it/sport/2026-12-26/1e171dc8-99b8-5371-9a5a-6a616acc8d56"
 },
 "5ee96ad8-3f16-57cc-8414-b96162ef83ed": {
-"start": "2026-12-27T12:35:00Z",
+"start": "2026-12-27T12:30:00Z",
 "end": "2026-12-27T14:00:00Z",
 "title": "Namur | Prova femminile",
 "short": "Coppa del Mondo",
@@ -100,7 +60,7 @@
 "url": "/it/it/sport/2026-12-27/8354af3f-3a64-569d-adfc-bb53fde9915d"
 },
 "261b800e-ce44-55a8-9c70-e9927076eb1f": {
-"start": "2026-12-28T09:00:00Z",
+"start": "2026-12-28T08:45:00Z",
 "end": "2026-12-28T10:30:00Z",
 "title": "Gosau | Gigante donne (1a manche)",
 "short": "Coppa del Mondo",
@@ -211,7 +171,7 @@
 },
 "77afbf4f-0f9b-5bcc-be05-d272fb515246": {
 "start": "2026-12-29T15:00:00Z",
-"end": "2026-12-29T17:30:00Z",
+"end": "2026-12-29T17:45:00Z",
 "title": "Oberstdorf | HS137 uomini",
 "short": "Quattro Trampolini",
 "sport": "Salto con sci",
@@ -348,5 +308,15 @@
 "league": "Pokljuka",
 "summary": "La Coppa del Mondo di biathlon propone dieci tappe da non perdere, una in più rispetto alle abitudini: tappa in Slovenia per la stagione che si chiude a marzo a Oslo, in Norvegia.",
 "url": "/it/it/sport/2027-1-2/392f851a-686a-5190-ac67-4760753ce121"
+},
+"bcebbcc3-cf21-59ea-8224-f1436f62bfb1": {
+"start": "2027-01-02T10:15:00Z",
+"end": "2027-01-02T11:45:00Z",
+"title": "Pokljuka | Sprint uomini",
+"short": "Coppa del Mondo",
+"sport": "Biathlon",
+"league": "Pokljuka",
+"summary": "Telecronaca Puppo-Ambesi. La Coppa del Mondo di biathlon propone dieci tappe da non perdere, una in più rispetto alle abitudini: tappa in Slovenia per la stagione che si chiude a marzo a Oslo, in Norvegia.",
+"url": "/it/it/sport/2027-1-2/bcebbcc3-cf21-59ea-8224-f1436f62bfb1"
 }
 }
