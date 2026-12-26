@@ -1,24 +1,4 @@
 {
-"b77f9714-8f0b-54a0-bd47-30dd2b90af52": {
-"start": "2026-12-25T12:37:00Z",
-"end": "2026-12-25T13:40:00Z",
-"title": "Heusden-Zolder | Prova femminile",
-"short": "Superprestige",
-"sport": "Ciclo-Cross",
-"league": "Heusden-Zolder",
-"summary": "Telecronaca Panchetti-Lazzaro. Con cinque prove già in archivio, il ciclo-cross si avvia alla fine della stagione di Superprestige con la tappa numero sei, quella natalizia, in Belgio.",
-"url": "/it/it/sport/2026-12-25/b77f9714-8f0b-54a0-bd47-30dd2b90af52"
-},
-"966cc7d1-030f-50f6-99d6-89855748201d": {
-"start": "2026-12-25T14:07:00Z",
-"end": "2026-12-25T15:30:00Z",
-"title": "Heusden-Zolder | Prova maschile",
-"short": "Superprestige",
-"sport": "Ciclo-Cross",
-"league": "Heusden-Zolder",
-"summary": "Telecronaca Panchetti-Lazzaro. Con cinque prove già in archivio, il ciclo-cross si avvia alla fine della stagione di Superprestige con la tappa numero sei, quella natalizia, in Belgio.",
-"url": "/it/it/sport/2026-12-25/966cc7d1-030f-50f6-99d6-89855748201d"
-},
 "add0fdda-e56b-57bd-b930-093577aff7d8": {
 "start": "2026-12-26T12:30:00Z",
 "end": "2026-12-26T14:00:00Z",
@@ -338,5 +318,25 @@
 "league": "Pokljuka",
 "summary": "La Coppa del Mondo di biathlon propone dieci tappe da non perdere, una in più rispetto alle abitudini: tappa in Slovenia per la stagione che si chiude a marzo a Oslo, in Norvegia.",
 "url": "/it/it/sport/2027-1-2/9e323660-8bc7-5274-8841-236bdf343f87"
+},
+"d84d27d0-d67c-589a-9e4d-8227b8a83f04": {
+"start": "2027-01-02T11:45:00Z",
+"end": "2027-01-02T13:00:00Z",
+"title": "Kranjska Gora | Gigante uomini (2a manche)",
+"short": "Coppa del Mondo",
+"sport": "Sci alpino",
+"league": "Kranjska Gora",
+"summary": "Telecronaca Filicic-Varettoni. Lo sci alpino torna protagonista per la 61ª Coppa del Mondo FIS: da Sölden a Sun Valley, per un totale di 21 tappe di pura adrenalina alla conquista delle Sfere di Cristallo.",
+"url": "/it/it/sport/2027-1-2/d84d27d0-d67c-589a-9e4d-8227b8a83f04"
+},
+"4a37a6fc-278f-5d10-80f6-19b4c6660c5f": {
+"start": "2027-01-02T12:15:00Z",
+"end": "2027-01-02T13:05:00Z",
+"title": "Pokljuka | Azzeramento",
+"short": "Sprint donne",
+"sport": "Biathlon",
+"league": "Pokljuka",
+"summary": "La Coppa del Mondo di biathlon propone dieci tappe da non perdere, una in più rispetto alle abitudini: tappa in Slovenia per la stagione che si chiude a marzo a Oslo, in Norvegia.",
+"url": "/it/it/sport/2027-1-2/4a37a6fc-278f-5d10-80f6-19b4c6660c5f"
 }
 }
