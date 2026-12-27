@@ -1,24 +1,4 @@
 {
-"add0fdda-e56b-57bd-b930-093577aff7d8": {
-"start": "2026-12-26T12:30:00Z",
-"end": "2026-12-26T14:00:00Z",
-"title": "Gavere | Prova femminile",
-"short": "Coppa del Mondo",
-"sport": "Ciclo-Cross",
-"league": "Gavere",
-"summary": "Telecronaca Panchetti-Lazzaro. Dodici gare in calendario, da novembre 2026 a febbraio 2027 con il gran finale a Hoogerheide. Questa tappa si svolge in Belgio.",
-"url": "/it/it/sport/2026-12-26/add0fdda-e56b-57bd-b930-093577aff7d8"
-},
-"1e171dc8-99b8-5371-9a5a-6a616acc8d56": {
-"start": "2026-12-26T14:00:00Z",
-"end": "2026-12-26T15:30:00Z",
-"title": "Gavere | Prova maschile",
-"short": "Coppa del Mondo",
-"sport": "Ciclo-Cross",
-"league": "Gavere",
-"summary": "Telecronaca Panchetti-Lazzaro. Dodici gare in calendario, da novembre 2026 a febbraio 2027 con il gran finale a Hoogerheide. Questa tappa si svolge in Belgio.",
-"url": "/it/it/sport/2026-12-26/1e171dc8-99b8-5371-9a5a-6a616acc8d56"
-},
 "5ee96ad8-3f16-57cc-8414-b96162ef83ed": {
 "start": "2026-12-27T12:30:00Z",
 "end": "2026-12-27T14:00:00Z",
@@ -338,5 +318,25 @@
 "league": "Pokljuka",
 "summary": "La Coppa del Mondo di biathlon propone dieci tappe da non perdere, una in più rispetto alle abitudini: tappa in Slovenia per la stagione che si chiude a marzo a Oslo, in Norvegia.",
 "url": "/it/it/sport/2027-1-2/4a37a6fc-278f-5d10-80f6-19b4c6660c5f"
+},
+"90f9ff09-c527-5dd2-a049-31c1e9a3054f": {
+"start": "2027-01-02T12:25:00Z",
+"end": "2027-01-02T13:30:00Z",
+"title": "Innsbruck | HS128 donne | Qualificazioni",
+"short": "Quattro Trampolini",
+"sport": "Salto con sci",
+"league": "Innsbruck",
+"summary": "Il Torneo dei Quattro Trampolini è la più prestigiosa competizione di salto con gli sci. Istituito nel 1952, si articola in quattro gare: Oberstdorf, Garmish, Innsbruck e Bischofshofen.",
+"url": "/it/it/sport/2027-1-2/90f9ff09-c527-5dd2-a049-31c1e9a3054f"
+},
+"5cfe3339-28a1-5530-9670-c0067504ab08": {
+"start": "2027-01-02T12:37:00Z",
+"end": "2027-01-02T13:40:00Z",
+"title": "Gullegem | Prova femminile",
+"short": "Superprestige",
+"sport": "Ciclo-Cross",
+"league": "Gullegem",
+"summary": "Telecronaca Panchetti-Lazzaro. Con sette prove già in archivio, il ciclo-cross arriva al finale della stagione di Superprestige con la tappa numero otto a Gullegem.",
+"url": "/it/it/sport/2027-1-2/5cfe3339-28a1-5530-9670-c0067504ab08"
 }
 }
