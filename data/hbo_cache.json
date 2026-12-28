@@ -1,24 +1,4 @@
 {
-"5ee96ad8-3f16-57cc-8414-b96162ef83ed": {
-"start": "2026-12-27T12:30:00Z",
-"end": "2026-12-27T14:00:00Z",
-"title": "Namur | Prova femminile",
-"short": "Coppa del Mondo",
-"sport": "Ciclo-Cross",
-"league": "Namur",
-"summary": "Telecronaca Panchetti-Lazzaro. Dodici gare in calendario, da novembre 2026 a febbraio 2027 con il gran finale a Hoogerheide. Questa tappa si svolge in Belgio.",
-"url": "/it/it/sport/2026-12-27/5ee96ad8-3f16-57cc-8414-b96162ef83ed"
-},
-"8354af3f-3a64-569d-adfc-bb53fde9915d": {
-"start": "2026-12-27T14:00:00Z",
-"end": "2026-12-27T15:30:00Z",
-"title": "Namur | Prova maschile",
-"short": "Coppa del Mondo",
-"sport": "Ciclo-Cross",
-"league": "Namur",
-"summary": "Telecronaca Panchetti-Lazzaro. Dodici gare in calendario, da novembre 2026 a febbraio 2027 con il gran finale a Hoogerheide. Questa tappa si svolge in Belgio.",
-"url": "/it/it/sport/2026-12-27/8354af3f-3a64-569d-adfc-bb53fde9915d"
-},
 "261b800e-ce44-55a8-9c70-e9927076eb1f": {
 "start": "2026-12-28T08:45:00Z",
 "end": "2026-12-28T10:30:00Z",
@@ -80,7 +60,7 @@
 "url": "/it/it/sport/2026-12-28/af0a4767-0603-504f-8be8-07f68aac3765"
 },
 "1adf2690-246a-5da5-8476-99f33916cb2a": {
-"start": "2026-12-29T09:00:00Z",
+"start": "2026-12-29T08:45:00Z",
 "end": "2026-12-29T10:30:00Z",
 "title": "Gosau | Slalom donne (1a manche)",
 "short": "Coppa del Mondo",
@@ -338,5 +318,65 @@
 "league": "Gullegem",
 "summary": "Telecronaca Panchetti-Lazzaro. Con sette prove già in archivio, il ciclo-cross arriva al finale della stagione di Superprestige con la tappa numero otto a Gullegem.",
 "url": "/it/it/sport/2027-1-2/5cfe3339-28a1-5530-9670-c0067504ab08"
+},
+"a369ae4e-c29d-5e88-89cf-a15bd0e12896": {
+"start": "2027-01-02T13:00:00Z",
+"end": "2027-01-02T14:25:00Z",
+"title": "Pokljuka | Sprint donne",
+"short": "Coppa del Mondo",
+"sport": "Biathlon",
+"league": "Pokljuka",
+"summary": "Telecronaca Puppo-Ambesi. La Coppa del Mondo di biathlon propone dieci tappe da non perdere, una in più rispetto alle abitudini: tappa in Slovenia per la stagione che si chiude a marzo a Oslo, in Norvegia.",
+"url": "/it/it/sport/2027-1-2/a369ae4e-c29d-5e88-89cf-a15bd0e12896"
+},
+"9f1ea635-a4ab-552a-ad8f-fb05b792ea85": {
+"start": "2027-01-02T13:00:00Z",
+"end": "2027-01-02T14:25:00Z",
+"title": "Pokljuka | Poligono",
+"short": "Sprint donne",
+"sport": "Biathlon",
+"league": "Pokljuka",
+"summary": "La Coppa del Mondo di biathlon propone dieci tappe da non perdere, una in più rispetto alle abitudini: tappa in Slovenia per la stagione che si chiude a marzo a Oslo, in Norvegia.",
+"url": "/it/it/sport/2027-1-2/9f1ea635-a4ab-552a-ad8f-fb05b792ea85"
+},
+"4879648a-fd0f-50d1-a03c-8f723262de33": {
+"start": "2027-01-02T13:00:00Z",
+"end": "2027-01-02T14:25:00Z",
+"title": "Pokljuka | Extra Feed",
+"short": "Sprint donne",
+"sport": "Biathlon",
+"league": "Pokljuka",
+"summary": "La Coppa del Mondo di biathlon propone dieci tappe da non perdere, una in più rispetto alle abitudini: tappa in Slovenia per la stagione che si chiude a marzo a Oslo, in Norvegia.",
+"url": "/it/it/sport/2027-1-2/4879648a-fd0f-50d1-a03c-8f723262de33"
+},
+"bfc7427e-320b-5c7d-acc9-912e76b8c5a1": {
+"start": "2027-01-02T13:05:00Z",
+"end": "2027-01-02T14:15:00Z",
+"title": "Les Rousses | 20 km MS TC uomini",
+"short": "Tour de Ski",
+"sport": "Sci di fondo",
+"league": "Les Rousses",
+"summary": "Telecronaca Gadin-Valbusa. Nove giorni di gare in occasione della 21esima edizione del Tour de Ski: si inizia il 1° e si chiude il 5 gennaio 2027 tra Francia, Germania e finale in Italia.",
+"url": "/it/it/sport/2027-1-2/bfc7427e-320b-5c7d-acc9-912e76b8c5a1"
+},
+"23941f10-c618-5a23-a229-49839e24eb40": {
+"start": "2027-01-02T14:07:00Z",
+"end": "2027-01-02T15:20:00Z",
+"title": "Gullegem | Prova maschile",
+"short": "Superprestige",
+"sport": "Ciclo-Cross",
+"league": "Gullegem",
+"summary": "Telecronaca Panchetti-Lazzaro. Con sette prove già in archivio, il ciclo-cross arriva al finale della stagione di Superprestige con la tappa numero otto a Gullegem.",
+"url": "/it/it/sport/2027-1-2/23941f10-c618-5a23-a229-49839e24eb40"
+},
+"7fdffb5e-9ab2-52e1-906f-cf89d92fbbf0": {
+"start": "2027-01-02T14:15:00Z",
+"end": "2027-01-02T16:00:00Z",
+"title": "Innsbruck | HS128 donne",
+"short": "Quattro Trampolini",
+"sport": "Salto con sci",
+"league": "Innsbruck",
+"summary": "Telecronaca Paone Casati. Il Torneo dei Quattro Trampolini è la più prestigiosa competizione di salto con gli sci. Istituito nel 1952, si articola in quattro gare: Oberstdorf, Garmish, Innsbruck e Bischofshofen.",
+"url": "/it/it/sport/2027-1-2/7fdffb5e-9ab2-52e1-906f-cf89d92fbbf0"
 }
 }
