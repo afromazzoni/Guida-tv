@@ -1,64 +1,4 @@
 {
-"261b800e-ce44-55a8-9c70-e9927076eb1f": {
-"start": "2026-12-28T08:45:00Z",
-"end": "2026-12-28T10:30:00Z",
-"title": "Gosau | Gigante donne (1a manche)",
-"short": "Coppa del Mondo",
-"sport": "Sci alpino",
-"league": "",
-"summary": "Telecronaca Bonzi-Alfieri. Lo sci alpino torna protagonista per la 61ª Coppa del Mondo FIS: da Sölden a Sun Valley, per un totale di 20 tappe di pura adrenalina alla conquista delle Sfere di Cristallo.",
-"url": "/it/it/sport/2026-12-28/261b800e-ce44-55a8-9c70-e9927076eb1f"
-},
-"3af44d8c-9b37-5c13-a37c-11eaccd41ad1": {
-"start": "2026-12-28T10:15:00Z",
-"end": "2026-12-28T12:30:00Z",
-"title": "Bormio | Discesa uomini",
-"short": "Coppa del Mondo",
-"sport": "Sci alpino",
-"league": "Bormio",
-"summary": "Telecronaca Filicic-Varettoni. Lo sci alpino torna protagonista per la 61ª Coppa del Mondo FIS: da Sölden a Sun Valley, per un totale di 21 tappe di pura adrenalina alla conquista delle Sfere di Cristallo.",
-"url": "/it/it/sport/2026-12-28/3af44d8c-9b37-5c13-a37c-11eaccd41ad1"
-},
-"9c6372e2-0407-5514-a4c1-7f288cbc56ce": {
-"start": "2026-12-28T11:45:00Z",
-"end": "2026-12-28T13:15:00Z",
-"title": "Gosau | Gigante donne (2a manche)",
-"short": "Coppa del Mondo",
-"sport": "Sci alpino",
-"league": "",
-"summary": "Telecronaca Bonzi-Alfieri. Lo sci alpino torna protagonista per la 61ª Coppa del Mondo FIS: da Sölden a Sun Valley, per un totale di 20 tappe di pura adrenalina alla conquista delle Sfere di Cristallo.",
-"url": "/it/it/sport/2026-12-28/9c6372e2-0407-5514-a4c1-7f288cbc56ce"
-},
-"accd72ec-773d-5cb2-a379-66e7062e6228": {
-"start": "2026-12-28T12:25:00Z",
-"end": "2026-12-28T13:30:00Z",
-"title": "Oberstdorf | HS137 donne | Qualificazioni",
-"short": "Quattro Trampolini",
-"sport": "Salto con sci",
-"league": "Oberstdorf",
-"summary": "Telecronaca Paone Casati-Ambesi. Il Torneo dei Quattro Trampolini è la più prestigiosa competizione di salto con gli sci. Istituito nel 1952, si articola in quattro gare: Oberstdorf, Garmish, Innsbruck e Bischofshofen.",
-"url": "/it/it/sport/2026-12-28/accd72ec-773d-5cb2-a379-66e7062e6228"
-},
-"222c1878-3aaa-5bf9-9810-45f63cc381c7": {
-"start": "2026-12-28T14:00:00Z",
-"end": "2026-12-28T16:00:00Z",
-"title": "Oberstdorf | HS137 donne",
-"short": "Quattro Trampolini",
-"sport": "Salto con sci",
-"league": "Oberstdorf",
-"summary": "Telecronaca Paone Casati-Ambesi. Il Torneo dei Quattro Trampolini è la più prestigiosa competizione di salto con gli sci. Istituito nel 1952, si articola in quattro gare: Oberstdorf, Garmish, Innsbruck e Bischofshofen.",
-"url": "/it/it/sport/2026-12-28/222c1878-3aaa-5bf9-9810-45f63cc381c7"
-},
-"af0a4767-0603-504f-8be8-07f68aac3765": {
-"start": "2026-12-28T16:30:00Z",
-"end": "2026-12-28T17:50:00Z",
-"title": "Oberstdorf | HS137 uomini | Qualificazioni",
-"short": "Quattro Trampolini",
-"sport": "Salto con sci",
-"league": "Oberstdorf",
-"summary": "Telecronaca Paone Casati-Ambesi. Il Torneo dei Quattro Trampolini è la più prestigiosa competizione di salto con gli sci. Istituito nel 1952, si articola in quattro gare: Oberstdorf, Garmish, Innsbruck e Bischofshofen.",
-"url": "/it/it/sport/2026-12-28/af0a4767-0603-504f-8be8-07f68aac3765"
-},
 "1adf2690-246a-5da5-8476-99f33916cb2a": {
 "start": "2026-12-29T08:45:00Z",
 "end": "2026-12-29T10:30:00Z",
@@ -378,5 +318,65 @@
 "league": "Innsbruck",
 "summary": "Telecronaca Paone Casati. Il Torneo dei Quattro Trampolini è la più prestigiosa competizione di salto con gli sci. Istituito nel 1952, si articola in quattro gare: Oberstdorf, Garmish, Innsbruck e Bischofshofen.",
 "url": "/it/it/sport/2027-1-2/7fdffb5e-9ab2-52e1-906f-cf89d92fbbf0"
+},
+"9882317b-2832-5281-a2fd-9e69b56b5d74": {
+"start": "2027-01-02T16:30:00Z",
+"end": "2027-01-02T17:50:00Z",
+"title": "Innsbruck | HS128 uomini | Qualificazioni",
+"short": "Quattro Trampolini",
+"sport": "Salto con sci",
+"league": "Innsbruck",
+"summary": "Telecronaca Paone Casati-Ambesi. Il Torneo dei Quattro Trampolini è la più prestigiosa competizione di salto con gli sci. Istituito nel 1952, si articola in quattro gare: Oberstdorf, Garmish, Innsbruck e Bischofshofen.",
+"url": "/it/it/sport/2027-1-2/9882317b-2832-5281-a2fd-9e69b56b5d74"
+},
+"4b4f0487-bc0c-5fa8-b34e-64c2b3f4e6de": {
+"start": "2027-01-03T08:45:00Z",
+"end": "2027-01-03T10:30:00Z",
+"title": "Kranjska Gora | Slalom uomini (1a manche)",
+"short": "Coppa del Mondo",
+"sport": "Sci alpino",
+"league": "Kranjska Gora",
+"summary": "Telecronaca Filicic-Varettoni. Lo sci alpino torna protagonista per la 61ª Coppa del Mondo FIS: da Sölden a Sun Valley, per un totale di 21 tappe di pura adrenalina alla conquista delle Sfere di Cristallo.",
+"url": "/it/it/sport/2027-1-3/4b4f0487-bc0c-5fa8-b34e-64c2b3f4e6de"
+},
+"99541005-3d19-53bc-b341-30c523aea741": {
+"start": "2027-01-03T09:50:00Z",
+"end": "2027-01-03T10:20:00Z",
+"title": "Pokljuka | Azzeramento",
+"short": "Staffetta uomini",
+"sport": "Biathlon",
+"league": "Pokljuka",
+"summary": "La Coppa del Mondo di biathlon propone dieci tappe da non perdere, una in più rispetto alle abitudini: tappa in Slovenia per la stagione che si chiude a marzo a Oslo, in Norvegia.",
+"url": "/it/it/sport/2027-1-3/99541005-3d19-53bc-b341-30c523aea741"
+},
+"365e3665-d176-50d7-bc54-8f1d91f886a9": {
+"start": "2027-01-03T10:25:00Z",
+"end": "2027-01-03T11:55:00Z",
+"title": "Pokljuka | Extra Feed",
+"short": "Staffetta uomini",
+"sport": "Biathlon",
+"league": "Pokljuka",
+"summary": "La Coppa del Mondo di biathlon propone dieci tappe da non perdere, una in più rispetto alle abitudini: tappa in Slovenia per la stagione che si chiude a marzo a Oslo, in Norvegia.",
+"url": "/it/it/sport/2027-1-3/365e3665-d176-50d7-bc54-8f1d91f886a9"
+},
+"292ab66c-9bbe-509c-b0b7-9f8676f20e60": {
+"start": "2027-01-03T10:25:00Z",
+"end": "2027-01-03T11:55:00Z",
+"title": "Pokljuka | Poligono",
+"short": "Staffetta uomini",
+"sport": "Biathlon",
+"league": "Pokljuka",
+"summary": "La Coppa del Mondo di biathlon propone dieci tappe da non perdere, una in più rispetto alle abitudini: tappa in Slovenia per la stagione che si chiude a marzo a Oslo, in Norvegia.",
+"url": "/it/it/sport/2027-1-3/292ab66c-9bbe-509c-b0b7-9f8676f20e60"
+},
+"92ec6fdf-f027-51bb-85c9-90171509aaff": {
+"start": "2027-01-03T10:25:00Z",
+"end": "2027-01-03T11:55:00Z",
+"title": "Pokljuka | Staffetta uomini",
+"short": "Coppa del Mondo",
+"sport": "Biathlon",
+"league": "Pokljuka",
+"summary": "Telecronaca Puppo-Ambesi. La Coppa del Mondo di biathlon propone dieci tappe da non perdere, una in più rispetto alle abitudini: tappa in Slovenia per la stagione che si chiude a marzo a Oslo, in Norvegia.",
+"url": "/it/it/sport/2027-1-3/92ec6fdf-f027-51bb-85c9-90171509aaff"
 }
 }
