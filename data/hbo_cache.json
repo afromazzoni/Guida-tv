@@ -1,64 +1,4 @@
 {
-"1adf2690-246a-5da5-8476-99f33916cb2a": {
-"start": "2026-12-29T08:45:00Z",
-"end": "2026-12-29T10:30:00Z",
-"title": "Gosau | Slalom donne (1a manche)",
-"short": "Coppa del Mondo",
-"sport": "Sci alpino",
-"league": "",
-"summary": "Telecronaca Bonzi-Alfieri. Lo sci alpino torna protagonista per la 61ª Coppa del Mondo FIS: da Sölden a Sun Valley, per un totale di 20 tappe di pura adrenalina alla conquista delle Sfere di Cristallo.",
-"url": "/it/it/sport/2026-12-29/1adf2690-246a-5da5-8476-99f33916cb2a"
-},
-"c619686d-3ed9-5c96-8a29-f15d67ec8fde": {
-"start": "2026-12-29T10:15:00Z",
-"end": "2026-12-29T12:30:00Z",
-"title": "Bormio | SuperG uomini",
-"short": "Coppa del Mondo",
-"sport": "Sci alpino",
-"league": "Bormio",
-"summary": "Telecronaca Filicic-Varettoni. Lo sci alpino torna protagonista per la 61ª Coppa del Mondo FIS: da Sölden a Sun Valley, per un totale di 21 tappe di pura adrenalina alla conquista delle Sfere di Cristallo.",
-"url": "/it/it/sport/2026-12-29/c619686d-3ed9-5c96-8a29-f15d67ec8fde"
-},
-"c8176d66-058b-5f6b-9ddd-5b6353e6d39a": {
-"start": "2026-12-29T11:45:00Z",
-"end": "2026-12-29T13:15:00Z",
-"title": "Gosau | Slalom donne (2a manche)",
-"short": "Coppa del Mondo",
-"sport": "Sci alpino",
-"league": "",
-"summary": "Telecronaca Bonzi-Alfieri. Lo sci alpino torna protagonista per la 61ª Coppa del Mondo FIS: da Sölden a Sun Valley, per un totale di 20 tappe di pura adrenalina alla conquista delle Sfere di Cristallo.",
-"url": "/it/it/sport/2026-12-29/c8176d66-058b-5f6b-9ddd-5b6353e6d39a"
-},
-"00d3f022-2b6f-5678-b2e2-759d68069e17": {
-"start": "2026-12-29T12:30:00Z",
-"end": "2026-12-29T14:00:00Z",
-"title": "Besançon | Prova femminile",
-"short": "Coppa del Mondo",
-"sport": "Ciclo-Cross",
-"league": "Besancon",
-"summary": "Telecronaca Panchetti-Lazzaro. Dodici gare in calendario, da novembre 2026 a febbraio 2027 con il gran finale a Hoogerheide. Questa tappa si svolge in Francia.",
-"url": "/it/it/sport/2026-12-29/00d3f022-2b6f-5678-b2e2-759d68069e17"
-},
-"3db6dccb-e9ac-5de8-a078-d4d1ced339fe": {
-"start": "2026-12-29T14:00:00Z",
-"end": "2026-12-29T15:30:00Z",
-"title": "Besançon | Prova maschile",
-"short": "Coppa del Mondo",
-"sport": "Ciclo-Cross",
-"league": "Besancon",
-"summary": "Telecronaca Panchetti-Lazzaro. Dodici gare in calendario, da novembre 2026 a febbraio 2027 con il gran finale a Hoogerheide. Questa tappa si svolge in Francia.",
-"url": "/it/it/sport/2026-12-29/3db6dccb-e9ac-5de8-a078-d4d1ced339fe"
-},
-"77afbf4f-0f9b-5bcc-be05-d272fb515246": {
-"start": "2026-12-29T15:00:00Z",
-"end": "2026-12-29T17:45:00Z",
-"title": "Oberstdorf | HS137 uomini",
-"short": "Quattro Trampolini",
-"sport": "Salto con sci",
-"league": "Oberstdorf",
-"summary": "Telecronaca Paone Casati-Ambesi. Il Torneo dei Quattro Trampolini è la più prestigiosa competizione di salto con gli sci. Istituito nel 1952, si articola in quattro gare: Oberstdorf, Garmish, Innsbruck e Bischofshofen.",
-"url": "/it/it/sport/2026-12-29/77afbf4f-0f9b-5bcc-be05-d272fb515246"
-},
 "d38d39fa-f20d-5365-8a07-af3f665d2380": {
 "start": "2026-12-30T17:27:00Z",
 "end": "2026-12-30T18:30:00Z",
@@ -378,5 +318,25 @@
 "league": "Pokljuka",
 "summary": "Telecronaca Puppo-Ambesi. La Coppa del Mondo di biathlon propone dieci tappe da non perdere, una in più rispetto alle abitudini: tappa in Slovenia per la stagione che si chiude a marzo a Oslo, in Norvegia.",
 "url": "/it/it/sport/2027-1-3/92ec6fdf-f027-51bb-85c9-90171509aaff"
+},
+"a574d9cb-8404-52fe-b205-37d693c6166d": {
+"start": "2027-01-03T11:45:00Z",
+"end": "2027-01-03T13:00:00Z",
+"title": "Kranjska Gora | Slalom uomini (2a manche)",
+"short": "Coppa del Mondo",
+"sport": "Sci alpino",
+"league": "Kranjska Gora",
+"summary": "Telecronaca Filicic-Varettoni. Lo sci alpino torna protagonista per la 61ª Coppa del Mondo FIS: da Sölden a Sun Valley, per un totale di 21 tappe di pura adrenalina alla conquista delle Sfere di Cristallo.",
+"url": "/it/it/sport/2027-1-3/a574d9cb-8404-52fe-b205-37d693c6166d"
+},
+"388844b7-8745-50f1-8260-a11a6bfd51f4": {
+"start": "2027-01-03T12:05:00Z",
+"end": "2027-01-03T13:05:00Z",
+"title": "Les Rousses | 15km Inseguimento TL donne",
+"short": "Tour de Ski",
+"sport": "Sci di fondo",
+"league": "Les Rousses",
+"summary": "Telecronaca Gadin-Valbusa. Nove giorni di gare in occasione della 21esima edizione del Tour de Ski: si inizia il 1° e si chiude il 5 gennaio 2027 tra Francia, Germania e finale in Italia.",
+"url": "/it/it/sport/2027-1-3/388844b7-8745-50f1-8260-a11a6bfd51f4"
 }
 }
